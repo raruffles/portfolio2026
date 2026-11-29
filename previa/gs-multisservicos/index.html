@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- SEO & Metadados Estruturados -->
+  <title>GS Multiserviços | Móveis Planejados e Marcenaria Sob Medida em Campinas e Região</title>
+  <meta name="description" content="GS Multiserviços em Campinas e região: móveis planejados sob medida, montagem técnica e projetos para cozinhas, closets, áreas gourmet, painéis e escritórios." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#09090B" />
+
+  <!-- Geo Tags para SEO Local (Campinas / SP) -->
+  <meta name="geo.region" content="BR-SP" />
+  <meta name="geo.placename" content="Campinas" />
+  <meta name="geo.position" content="-22.9099;-47.0626" />
+  <meta name="ICBM" content="-22.9099, -47.0626" />
+
+  <!-- OpenGraph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="GS Multiserviços" />
+  <meta property="og:title" content="GS Multiserviços | Móveis Planejados &amp; Marcenaria em Campinas e Região" />
+  <meta property="og:description" content="Projetos sob medida para cozinhas, dormitórios, closets, salas e escritórios na Região Metropolitana de Campinas." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GS Multiserviços | Campinas &amp; Região" />
+  <meta name="twitter:description" content="Móveis planejados sob medida e soluções em marcenaria para Campinas e região." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" />
+
+  <!-- Tipografia Oficial: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          },
+          animation: {
+            float: 'float 4s ease-in-out infinite',
+            'float-delayed': 'float 4.5s ease-in-out 1.5s infinite',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "#empresa",
+        "name": "GS Multiserviços",
+        "description": "Soluções em móveis planejados sob medida, montagem especializada e marcenaria residencial e comercial em Campinas e região.",
+        "priceRange": "$$",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Campinas",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "areaServed": ["Campinas", "Hortolândia", "Sumaré", "Valinhos", "Paulínia", "Indaiatuba"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quais regiões próximas a Campinas a GS Multiserviços atende?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos Campinas, Hortolândia, Sumaré, Paulínia, Valinhos, Vinhedo e Indaiatuba para projetos sob medida e instalações residenciais ou comerciais."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como solicitar uma visita técnica e orçamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode solicitar orçamento diretamente pelo WhatsApp ou formulário desta página informando seu bairro, cidade e os ambientes que deseja planejar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês realizam projetos completos e também adaptações sob medida?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Atendemos desde cozinhas, closets e painéis sob medida até ajustes técnicos, instalações de mobiliário e soluções completas para residências e empresas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    html {
+      font-size: 16px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      overscroll-behavior-y: none;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+    a, button {
+      touch-action: manipulation;
+    }
+    input, select, textarea {
+      font-size: max(16px, 1rem);
+    }
+    .hero-cutout-banner {
+      clip-path: polygon(
+        0% 0%,
+        calc(50% - 160px) 0%,
+        50% 32px,
+        calc(50% + 160px) 0%,
+        100% 0%,
+        100% 100%,
+        0% 100%
+      );
+    }
+    @media (max-width: 640px) {
+      .hero-cutout-banner {
+        clip-path: none;
+        border-radius: 24px;
+      }
+    }
+    .bento-cutout-top {
+      clip-path: polygon(
+        0% 24px,
+        calc(50% - 160px) 24px,
+        calc(50% - 120px) 0px,
+        calc(50% + 120px) 0px,
+        calc(50% + 160px) 24px,
+        100% 24px,
+        100% 100%,
+        0% 100%
+      );
+    }
+    @media (max-width: 640px) {
+      .bento-cutout-top {
+        clip-path: none;
+        border-radius: 32px;
+      }
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid #D97706 !important;
+      outline-offset: 3px !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-950">
+
+  <a href="#conteudo-principal" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-6 focus:py-3 focus:bg-amber-400 focus:text-slate-950 focus:font-extrabold focus:rounded-xl focus:shadow-2xl">
+    Pular para o conteúdo principal
+  </a>
+
+  <!-- HEADER (Sem logo, apenas nome no cabeçalho) -->
+  <header class="fixed top-0 left-0 right-0 z-50 pt-3 md:pt-4 px-3 sm:px-6 md:px-8 pointer-events-none" role="banner">
+    <div class="max-w-7xl mx-auto flex items-center justify-between pointer-events-auto bg-white/95 backdrop-blur-md border-2 border-slate-200 shadow-xl shadow-slate-900/5 px-4 sm:px-7 py-2.5 rounded-full min-h-[60px] sm:min-h-[64px]">
+
+      <a href="#inicio" class="flex flex-col flex-shrink-0 mr-2 sm:mr-4 xl:mr-8 group select-none" aria-label="GS Multiserviços — Página Inicial">
+        <span class="font-black text-[16px] sm:text-[18px] tracking-tight text-slate-950 uppercase leading-none whitespace-nowrap group-hover:text-amber-700 transition-colors">
+          GS <span class="text-amber-700">Multiserviços</span>
+        </span>
+        <span class="text-[12px] text-slate-600 font-bold leading-tight whitespace-nowrap mt-0.5">
+          Campinas &amp; Região
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[15px] font-extrabold text-slate-700" aria-label="Navegação Principal">
+        <a href="#sobre-nos" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Sobre</a>
+        <a href="#ambientes" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Ambientes</a>
+        <a href="#diferenciais" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Diferenciais</a>
+        <a href="#processo" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Como Funciona</a>
+        <a href="#duvidas" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Dúvidas</a>
+        <a href="#contato" class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-4 flex-shrink-0 ml-auto lg:ml-0">
+        <a href="tel:19999999999" data-tel-link class="hidden xl:flex items-center gap-2 text-[15px] font-extrabold text-slate-900 hover:text-amber-700 transition-colors px-2 py-2 min-h-[48px] rounded-xl whitespace-nowrap" aria-label="Telefone GS Multiserviços">
+          <i class="bi bi-telephone-fill text-amber-700 text-base" aria-hidden="true"></i>
+          <span data-phone-display>(19) 99999-9999</span>
+        </a>
+
+        <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Vim pelo site da GS Multiserviços e gostaria de solicitar um orçamento." target="_blank" rel="noopener noreferrer" class="bg-amber-400 hover:bg-slate-950 text-slate-950 hover:text-amber-400 border-2 border-amber-400 hover:border-slate-950 font-black text-[14px] sm:text-[15px] px-4 sm:px-6 py-2.5 min-h-[44px] sm:min-h-[48px] rounded-full shadow-md hover:shadow-xl active:scale-95 transition-all duration-200 flex items-center justify-center gap-2 whitespace-nowrap select-none">
+          <i class="bi bi-whatsapp text-[17px]" aria-hidden="true"></i>
+          <span class="hidden sm:inline">Orçamento</span>
+          <span class="sm:hidden">WhatsApp</span>
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden w-11 h-11 min-w-[44px] min-h-[44px] flex items-center justify-center text-slate-900 rounded-full hover:bg-slate-100 transition-colors" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobileDrawer">
+          <i class="bi bi-list text-2xl" id="menuOpenIcon"></i>
+          <i class="bi bi-x-lg text-xl hidden" id="menuCloseIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="hidden lg:hidden max-w-7xl mx-auto mt-2 pointer-events-auto bg-white/98 backdrop-blur-xl border-2 border-slate-200 rounded-3xl p-5 shadow-2xl">
+      <nav class="flex flex-col gap-2 font-bold text-[16px] text-slate-800" aria-label="Navegação Mobile">
+        <a href="#sobre-nos" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-info-circle text-amber-700"></i> Sobre Nós</a>
+        <a href="#ambientes" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-grid-1x2 text-amber-700"></i> Ambientes &amp; Serviços</a>
+        <a href="#diferenciais" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-award text-amber-700"></i> Diferenciais</a>
+        <a href="#processo" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-rulers text-amber-700"></i> Como Funciona</a>
+        <a href="#duvidas" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-question-circle text-amber-700"></i> Dúvidas (FAQ)</a>
+        <a href="#contato" class="p-3 min-h-[44px] rounded-xl hover:bg-slate-100 flex items-center gap-3"><i class="bi bi-geo-alt text-amber-700"></i> Contato</a>
+        <div class="pt-3 border-t border-slate-200">
+          <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Vim pelo site da GS Multiserviços." target="_blank" rel="noopener noreferrer" class="w-full min-h-[48px] bg-emerald-700 text-white font-black text-center py-3 rounded-full flex items-center justify-center gap-2">
+            <i class="bi bi-whatsapp"></i> WhatsApp: <span data-phone-display>(19) 99999-9999</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative pt-28 sm:pt-36 md:pt-40 pb-16 md:pb-24 overflow-hidden" aria-labelledby="hero-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center mb-10 md:mb-12">
+
+          <div class="lg:col-span-7 text-left">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-10 h-[3px] bg-amber-600 rounded-full flex-shrink-0" aria-hidden="true"></span>
+              <span class="text-[14px] sm:text-[15px] font-black tracking-wider text-amber-700 uppercase flex items-center gap-2">
+                <i class="bi bi-geo-alt-fill text-amber-600 text-base flex-shrink-0" aria-hidden="true"></i>
+                Campinas &amp; Região Metropolitana
+              </span>
+            </div>
+
+            <h1 id="hero-heading" class="text-[34px] sm:text-[46px] md:text-[54px] lg:text-[60px] xl:text-[66px] font-black text-slate-950 tracking-tight leading-[1.07]">
+              Móveis planejados e soluções completas <span class="text-amber-700">sob medida.</span>
+            </h1>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col justify-center text-left">
+            <p class="text-[17px] md:text-[18px] text-slate-700 font-medium leading-relaxed mb-6">
+              A <strong>GS Multiserviços</strong> atende Campinas e região com projetos sob medida, marcenaria de precisão, instalações e montagem técnica para sua casa ou empresa.
+            </p>
+
+            <div class="flex flex-col gap-3 mb-5 w-full max-w-md">
+              <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de solicitar um orçamento com a GS Multiserviços." target="_blank" rel="noopener noreferrer" class="min-h-[56px] w-full bg-amber-400 hover:bg-slate-950 text-slate-950 hover:text-amber-400 border-2 border-amber-400 hover:border-slate-950 font-black text-[17px] sm:text-[18px] px-8 py-3.5 rounded-full shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-3 whitespace-nowrap select-none">
+                <i class="bi bi-whatsapp text-2xl flex-shrink-0" aria-hidden="true"></i>
+                <span>Solicitar Orçamento</span>
+              </a>
+              <a href="#ambientes" class="min-h-[52px] w-full bg-slate-100 hover:bg-slate-200 text-slate-900 font-extrabold text-[16px] px-6 py-3 rounded-full border-2 border-slate-300 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 whitespace-nowrap select-none">
+                <i class="bi bi-grid-1x2-fill text-amber-700 flex-shrink-0" aria-hidden="true"></i>
+                <span>Ver Ambientes &amp; Serviços</span>
+              </a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[15px] font-bold text-slate-700">
+              <span class="flex items-center gap-2 whitespace-nowrap">
+                <i class="bi bi-rulers text-amber-700 text-base flex-shrink-0" aria-hidden="true"></i>
+                Medição &amp; Instalação
+              </span>
+              <span class="flex items-center gap-2 whitespace-nowrap">
+                <i class="bi bi-patch-check-fill text-amber-700 text-base flex-shrink-0" aria-hidden="true"></i>
+                Atendimento em Campinas
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full rounded-[32px] md:rounded-[48px] overflow-hidden shadow-2xl border-2 border-slate-200 bg-slate-950">
+          <div class="relative h-[400px] sm:h-[480px] md:h-[560px] w-full hero-cutout-banner overflow-hidden group">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85"
+              alt="Ambiente planejado sob medida — GS Multiserviços Campinas"
+              fetchpriority="high"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-transparent to-slate-950/55"></div>
+
+            <div class="absolute top-8 left-1/2 -translate-x-1/2 hidden md:flex items-center gap-3 bg-slate-900/95 backdrop-blur-md border-2 border-amber-400 text-white px-6 py-2.5 rounded-full text-[15px] font-bold shadow-2xl min-h-[48px]">
+              <span class="w-3 h-3 rounded-full bg-emerald-400 animate-ping" aria-hidden="true"></span>
+              <i class="bi bi-tools text-amber-400 text-lg" aria-hidden="true"></i>
+              <span class="text-amber-400 font-black">Projeto + Instalação:</span>
+              <span class="font-extrabold">Residencial e Comercial</span>
+            </div>
+
+            <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 bg-white/95 backdrop-blur-md border-2 border-slate-300 shadow-2xl px-5 sm:px-6 py-3 rounded-full flex items-center gap-3 sm:gap-4 animate-float min-h-[56px]">
+              <div class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center font-black flex-shrink-0" aria-hidden="true">
+                <i class="bi bi-rulers text-lg"></i>
+              </div>
+              <div class="flex flex-col text-left">
+                <span class="text-[16px] md:text-[18px] font-black text-slate-950 leading-tight">Soluções Completas</span>
+                <span class="text-[13px] sm:text-[14px] text-slate-700 font-bold leading-tight">Marcenaria, Ajustes &amp; Montagem</span>
+              </div>
+            </div>
+
+            <div class="absolute bottom-6 right-6 md:bottom-10 md:right-10 bg-white/95 backdrop-blur-md border-2 border-slate-300 shadow-2xl px-5 sm:px-6 py-3 rounded-full flex items-center gap-3 sm:gap-4 animate-float-delayed min-h-[56px]">
+              <div class="w-10 h-10 rounded-full bg-slate-950 text-amber-400 flex items-center justify-center font-black flex-shrink-0 border border-amber-500/30" aria-hidden="true">
+                <i class="bi bi-geo-alt-fill text-lg"></i>
+              </div>
+              <div class="flex flex-col text-left">
+                <span class="text-[16px] md:text-[18px] font-black text-slate-950 leading-tight">Campinas &amp; RMC</span>
+                <span class="text-[13px] sm:text-[14px] text-slate-700 font-bold leading-tight">Atendimento Ágil na Região</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-6 border-t-2 border-slate-200">
+          <div class="text-center p-5 bg-white rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-all">
+            <div class="text-[28px] sm:text-[34px] font-black text-slate-950 leading-none">100%</div>
+            <div class="text-[14px] sm:text-[15px] text-slate-700 font-bold mt-2">Sob Medida</div>
+          </div>
+          <div class="text-center p-5 bg-white rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-all">
+            <div class="text-[28px] sm:text-[34px] font-black text-slate-950 leading-none">Multi</div>
+            <div class="text-[14px] sm:text-[15px] text-slate-700 font-bold mt-2">Projeto à Instalação</div>
+          </div>
+          <div class="text-center p-5 bg-white rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-all">
+            <div class="text-[28px] sm:text-[34px] font-black text-slate-950 leading-none">6+</div>
+            <div class="text-[14px] sm:text-[15px] text-slate-700 font-bold mt-2">Ambientes Atendidos</div>
+          </div>
+          <div class="text-center p-5 bg-white rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-all">
+            <div class="text-[28px] sm:text-[34px] font-black text-slate-950 leading-none">RMC</div>
+            <div class="text-[14px] sm:text-[15px] text-slate-700 font-bold mt-2">Campinas &amp; Região</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre-nos" class="py-20 bg-slate-50/80 border-t-2 border-slate-200" aria-labelledby="sobre-nos-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+          <div class="lg:col-span-4 flex flex-col justify-center">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-10 h-[3px] bg-amber-600 rounded-full" aria-hidden="true"></span>
+              <span class="text-[14px] font-black tracking-widest text-amber-700 uppercase">Sobre Nós</span>
+            </div>
+            <h2 id="sobre-nos-heading" class="text-[32px] md:text-[42px] font-black text-slate-950 tracking-tight leading-[1.1] mb-6">
+              Versatilidade técnica para resolver cada ambiente.
+            </h2>
+            <p class="text-[16px] text-slate-700 leading-relaxed mb-5 font-medium">
+              A <strong class="text-slate-950 font-extrabold">GS Multiserviços</strong> atua em Campinas e cidades vizinhas entregando móveis sob medida, instalações limpas e soluções práticas para imóveis residenciais e comerciais.
+            </p>
+            <p class="text-[16px] text-slate-700 leading-relaxed mb-8 font-medium">
+              Da concepção de armários e painéis até a montagem final alinhada e ajustes finos no local, unimos agilidade de atendimento e foco em funcionalidade real.
+            </p>
+            <div class="pt-5 border-t-2 border-slate-200">
+              <h3 class="font-black text-[18px] text-slate-950">GS Multiserviços</h3>
+              <p class="text-[14px] text-slate-600 font-semibold">Campinas &bull; Hortolândia &bull; Sumaré &bull; Valinhos &bull; Paulínia</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4">
+            <div class="relative rounded-[32px] overflow-hidden shadow-2xl border-2 border-slate-300 h-[480px] group bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+                alt="Projeto de interiores com marcenaria sob medida em Campinas"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200">
+                <div class="flex items-center gap-2 mb-1">
+                  <i class="bi bi-check2-circle text-amber-700 text-xl" aria-hidden="true"></i>
+                  <span class="text-[17px] font-black text-slate-950 block">Solução Ponta a Ponta</span>
+                </div>
+                <span class="text-[14px] text-slate-700 font-bold">Do planejamento ao acabamento instalado</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 flex flex-col justify-center space-y-4">
+            <div class="bg-white p-5 rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-colors">
+              <div class="w-12 h-1.5 bg-amber-500 rounded-full mb-3" aria-hidden="true"></div>
+              <h3 class="text-[20px] font-black text-slate-950 mb-1 flex items-center gap-2">
+                <i class="bi bi-rulers text-amber-700 text-lg" aria-hidden="true"></i>
+                <span>Encaixe Preciso</span>
+              </h3>
+              <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+                Medição conferida no imóvel para aproveitar nichos, cantos e paredes sem desperdício de espaço.
+              </p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-colors">
+              <div class="w-12 h-1.5 bg-amber-500 rounded-full mb-3" aria-hidden="true"></div>
+              <h3 class="text-[20px] font-black text-slate-950 mb-1 flex items-center gap-2">
+                <i class="bi bi-tools text-amber-700 text-lg" aria-hidden="true"></i>
+                <span>Montagem Técnica</span>
+              </h3>
+              <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+                Nivelamento preciso de portas, gavetas, ferragens e fixações seguras em qualquer superfície.
+              </p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border-2 border-slate-200 shadow-sm hover:border-amber-500 transition-colors">
+              <div class="w-12 h-1.5 bg-amber-500 rounded-full mb-3" aria-hidden="true"></div>
+              <h3 class="text-[20px] font-black text-slate-950 mb-1 flex items-center gap-2">
+                <i class="bi bi-lightning-charge-fill text-amber-700 text-lg" aria-hidden="true"></i>
+                <span>Atendimento Ágil</span>
+              </h3>
+              <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+                Orçamento rápido via WhatsApp com atendimento flexível em Campinas e cidades vizinhas.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- AMBIENTES -->
+    <section id="ambientes" class="py-24 bg-white border-t-2 border-slate-200" aria-labelledby="ambientes-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <div class="flex items-center justify-center gap-3 mb-3">
+            <span class="w-8 h-[3px] bg-amber-600 rounded-full" aria-hidden="true"></span>
+            <span class="text-[14px] font-black tracking-widest text-amber-700 uppercase">Catálogo de Soluções</span>
+            <span class="w-8 h-[3px] bg-amber-600 rounded-full" aria-hidden="true"></span>
+          </div>
+          <h2 id="ambientes-heading" class="text-[34px] sm:text-[44px] lg:text-[50px] font-black text-slate-950 tracking-tight leading-[1.1]">
+            Ambientes sob medida na <span class="text-amber-700">GS Multiserviços</span>
+          </h2>
+          <p class="text-[18px] text-slate-700 font-semibold mt-3">
+            Clique no ambiente desejado para iniciar seu atendimento no WhatsApp.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-4">
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Cozinha Planejada* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-slate-200 h-[460px] bg-slate-900 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=85" alt="Cozinha planejada sob medida" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+              <div class="relative z-10 w-full bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200 group-hover:border-amber-400 transition-colors flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-slate-950 truncate pr-2">1. Cozinhas Sob Medida</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-house-heart-fill text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-700 font-medium leading-snug line-clamp-3">Armários funcionais, torres quentes, gavetões reforçados e aproveitamento total das paredes.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-800">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Orçar Cozinha</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Closet e Dormitório* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-slate-200 h-[460px] bg-slate-900 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1646592473245-705ee616162a?auto=format&fit=crop&w=1200&q=85" alt="Closet e guarda-roupas planejados" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+              <div class="relative z-10 w-full bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200 group-hover:border-amber-400 transition-colors flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-slate-950 truncate pr-2">2. Closets &amp; Dormitórios</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-door-closed-fill text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-700 font-medium leading-snug line-clamp-3">Guarda-roupas com portas de correr, cabeceiras, criados-mudos e organização sob medida.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-800">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Orçar Closet</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Painel Ripado e Sala* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-slate-200 h-[460px] bg-slate-900 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=1200&q=85" alt="Sala planejada com painel e rack" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+              <div class="relative z-10 w-full bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200 group-hover:border-amber-400 transition-colors flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-slate-950 truncate pr-2">3. Salas &amp; Painéis Ripados</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-tv-fill text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-700 font-medium leading-snug line-clamp-3">Painéis para TV, racks, nichos e estantes com acabamento limpo e passagem oculta de cabos.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-800">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Orçar Sala</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Área Gourmet* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-slate-200 h-[460px] bg-slate-900 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=85" alt="Área gourmet planejada integrada" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+              <div class="relative z-10 w-full bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200 group-hover:border-amber-400 transition-colors flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-slate-950 truncate pr-2">4. Áreas Gourmet</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-cup-straw text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-700 font-medium leading-snug line-clamp-3">Armários sob bancadas, adegas e soluções práticas para varandas e espaços de churrasco.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-800">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Orçar Gourmet</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Banheiro e Lavabo* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-slate-200 h-[460px] bg-slate-900 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1630699144641-72fa7a6b8aa1?auto=format&fit=crop&w=1200&q=85" alt="Gabinete de banheiro sob medida" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+              <div class="relative z-10 w-full bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-slate-200 group-hover:border-amber-400 transition-colors flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-slate-950 truncate pr-2">5. Banheiros &amp; Lavabos</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-droplet-fill text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-700 font-medium leading-snug line-clamp-3">Gabinetes suspensos e armários planejados com acabamento adequado para áreas úmidas.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-800">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Orçar Banheiro</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Gostaria de um orçamento para *Montagem Técnica e Escritório* na GS Multiserviços." target="_blank" rel="noopener noreferrer" class="group relative rounded-[24px] overflow-hidden shadow-md hover:shadow-2xl border-2 border-amber-400 h-[460px] bg-slate-950 flex flex-col justify-end p-5 hover:-translate-y-2 transition-all duration-300 block">
+              <img src="https://images.unsplash.com/photo-1772475385509-93fd87a2d4ba?auto=format&fit=crop&w=1200&q=85" alt="Home office e montagem especializada" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent"></div>
+              <div class="relative z-10 w-full bg-slate-900/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-amber-400 flex flex-col justify-between h-[190px]">
+                <div class="h-10 flex items-center justify-between">
+                  <h3 class="text-[18px] font-black text-white truncate pr-2">6. Home Office &amp; Montagem</h3>
+                  <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center flex-shrink-0"><i class="bi bi-tools text-lg" aria-hidden="true"></i></span>
+                </div>
+                <p class="text-[14.5px] text-slate-300 font-medium leading-snug line-clamp-3">Estações de trabalho, escritórios planejados, adaptações e montagem técnica especializada.</p>
+                <div class="flex items-center justify-between text-[15px] font-black text-amber-400">
+                  <span class="flex items-center gap-1.5"><i class="bi bi-whatsapp" aria-hidden="true"></i> Solicitar Visita</span>
+                  <i class="bi bi-arrow-right text-lg" aria-hidden="true"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section id="diferenciais" class="py-20 bg-white" aria-labelledby="diferenciais-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="relative bg-[#09090B] text-white rounded-[32px] md:rounded-[48px] bento-cutout-top p-6 sm:p-12 md:p-16 border-2 border-slate-800 shadow-2xl overflow-hidden">
+          <div class="text-center max-w-3xl mx-auto mb-12 pt-4">
+            <h2 id="diferenciais-heading" class="text-[32px] sm:text-[42px] lg:text-[48px] font-black text-white tracking-tight leading-[1.1]">
+              Por que escolher a <span class="text-amber-400">GS Multiserviços</span>?
+            </h2>
+            <p class="text-[17px] text-slate-300 font-medium mt-3 leading-relaxed">
+              Agilidade em Campinas e Região Metropolitana com foco em acabamento limpo e soluções práticas.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="flex flex-col items-start p-6 rounded-2xl bg-white/[0.04] border-2 border-white/10 hover:border-amber-400/50 transition-colors">
+              <div class="w-14 h-14 rounded-2xl bg-amber-500/20 border-2 border-amber-400 flex items-center justify-center text-amber-400 mb-5" aria-hidden="true">
+                <i class="bi bi-rulers text-2xl"></i>
+              </div>
+              <h3 class="text-[20px] font-black text-white mb-2">Medição &amp; Precisão</h3>
+              <p class="text-[15px] text-slate-300 leading-relaxed font-normal">
+                Projetos adaptados às medidas exatas do seu espaço para encaixe perfeito e zero desperdício.
+              </p>
+            </div>
+
+            <div class="flex flex-col items-start p-6 rounded-2xl bg-white/[0.04] border-2 border-white/10 hover:border-amber-400/50 transition-colors">
+              <div class="w-14 h-14 rounded-2xl bg-amber-500/20 border-2 border-amber-400 flex items-center justify-center text-amber-400 mb-5" aria-hidden="true">
+                <i class="bi bi-tools text-2xl"></i>
+              </div>
+              <h3 class="text-[20px] font-black text-white mb-2">Instalação Cuidadosa</h3>
+              <p class="text-[15px] text-slate-300 leading-relaxed font-normal">
+                Equipe preparada para montagem organizada, regulagem de ferragens e limpeza após a entrega.
+              </p>
+            </div>
+
+            <div class="flex flex-col items-start p-6 rounded-2xl bg-white/[0.04] border-2 border-white/10 hover:border-amber-400/50 transition-colors">
+              <div class="w-14 h-14 rounded-2xl bg-amber-500/20 border-2 border-amber-400 flex items-center justify-center text-amber-400 mb-5" aria-hidden="true">
+                <i class="bi bi-geo-alt-fill text-2xl"></i>
+              </div>
+              <h3 class="text-[20px] font-black text-white mb-2">Foco Regional (RMC)</h3>
+              <p class="text-[15px] text-slate-300 leading-relaxed font-normal">
+                Atendimento direto em Campinas, Hortolândia, Sumaré, Paulínia, Valinhos e Indaiatuba.
+              </p>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Quero agendar uma visita técnica com a GS Multiserviços." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-amber-400 hover:bg-white text-slate-950 font-black text-[16px] md:text-[18px] px-10 py-4 min-h-[56px] rounded-full border-2 border-amber-400 hover:border-white shadow-2xl hover:scale-105 active:scale-95 transition-all duration-200 select-none">
+              <i class="bi bi-whatsapp text-2xl" aria-hidden="true"></i>
+              <span>Agendar Visita Técnica</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section id="processo" class="py-20 bg-slate-50/80 border-y-2 border-slate-200" aria-labelledby="processo-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-black text-[13px] uppercase tracking-wider mb-4">
+            <i class="bi bi-diagram-3-fill" aria-hidden="true"></i>
+            <span>Do Orçamento à Entrega</span>
+          </div>
+          <h2 id="processo-heading" class="text-[32px] sm:text-[42px] font-black text-slate-950 tracking-tight leading-[1.1]">
+            Atendimento simples em <span class="text-amber-700">3 etapas</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="bg-white p-7 rounded-2xl border-2 border-slate-200 shadow-sm">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-slate-950 text-amber-400 font-black text-lg mb-4">01</span>
+            <h3 class="text-[20px] font-black text-slate-950 mb-2">Contato &amp; Medidas</h3>
+            <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+              Você explica o que precisa pelo WhatsApp e agendamos a conferência técnica no local.
+            </p>
+          </div>
+          <div class="bg-white p-7 rounded-2xl border-2 border-slate-200 shadow-sm">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-slate-950 text-amber-400 font-black text-lg mb-4">02</span>
+            <h3 class="text-[20px] font-black text-slate-950 mb-2">Orçamento Transparente</h3>
+            <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+              Apresentamos opções de materiais, ferragens e prazos claros antes da execução.
+            </p>
+          </div>
+          <div class="bg-white p-7 rounded-2xl border-2 border-slate-200 shadow-sm">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-slate-950 text-amber-400 font-black text-lg mb-4">03</span>
+            <h3 class="text-[20px] font-black text-slate-950 mb-2">Execução &amp; Montagem</h3>
+            <p class="text-[15px] text-slate-700 leading-relaxed font-medium">
+              Instalação finalizada com alinhamento preciso de portas, gavetas e acabamentos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="duvidas" class="py-20 bg-white" aria-labelledby="duvidas-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="relative bg-[#09090B] text-white rounded-[32px] md:rounded-[48px] p-6 sm:p-12 md:p-16 border-2 border-slate-800 shadow-2xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+            <div class="lg:col-span-5">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-10 h-[3px] bg-amber-400 rounded-full" aria-hidden="true"></span>
+                <span class="text-[14px] font-black tracking-widest text-amber-400 uppercase">Tire suas Dúvidas</span>
+              </div>
+              <h2 id="duvidas-heading" class="text-[32px] md:text-[44px] font-black text-white tracking-tight leading-[1.1] mb-5">
+                Perguntas <span class="text-amber-400">Frequentes</span>
+              </h2>
+              <p class="text-[17px] text-slate-300 leading-relaxed font-normal mb-8">
+                Respostas rápidas sobre regiões atendidas, orçamentos e serviços sob medida.
+              </p>
+              <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Tenho uma dúvida sobre a GS Multiserviços." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-amber-400 hover:bg-white text-slate-950 font-black text-[15px] px-8 py-3.5 min-h-[48px] rounded-full border-2 border-amber-400 hover:border-white transition-all duration-200 select-none">
+                <i class="bi bi-whatsapp text-xl" aria-hidden="true"></i>
+                <span>Falar no WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="lg:col-span-7 space-y-3.5" id="faq-accordion">
+              <div class="bg-white/[0.05] border-2 border-white/10 rounded-2xl overflow-hidden">
+                <button type="button" class="w-full text-left px-6 py-5 flex items-center justify-between font-black text-[17px] md:text-[18px] text-white hover:text-amber-400 transition-colors min-h-[56px]" onclick="toggleFaq(this)" aria-expanded="true">
+                  <span>Quais cidades da região de Campinas vocês atendem?</span>
+                  <span class="text-amber-400 text-[24px] font-black icon" aria-hidden="true">&minus;</span>
+                </button>
+                <div class="px-6 pb-6 text-[15px] text-slate-200 font-medium content leading-relaxed">
+                  Atendemos Campinas, Hortolândia, Sumaré, Paulínia, Valinhos, Vinhedo e Indaiatuba para projetos sob medida, instalações e montagem.
+                </div>
+              </div>
+
+              <div class="bg-white/[0.05] border-2 border-white/10 rounded-2xl overflow-hidden">
+                <button type="button" class="w-full text-left px-6 py-5 flex items-center justify-between font-black text-[17px] md:text-[18px] text-white hover:text-amber-400 transition-colors min-h-[56px]" onclick="toggleFaq(this)" aria-expanded="false">
+                  <span>Como faço para pedir um orçamento?</span>
+                  <span class="text-amber-400 text-[24px] font-black icon" aria-hidden="true">+</span>
+                </button>
+                <div class="px-6 pb-6 text-[15px] text-slate-200 font-medium hidden content leading-relaxed">
+                  Basta enviar fotos, medidas aproximadas ou sua necessidade pelo formulário abaixo ou pelo botão de WhatsApp.
+                </div>
+              </div>
+
+              <div class="bg-white/[0.05] border-2 border-white/10 rounded-2xl overflow-hidden">
+                <button type="button" class="w-full text-left px-6 py-5 flex items-center justify-between font-black text-[17px] md:text-[18px] text-white hover:text-amber-400 transition-colors min-h-[56px]" onclick="toggleFaq(this)" aria-expanded="false">
+                  <span>Vocês fazem também ajustes, adaptações e montagem?</span>
+                  <span class="text-amber-400 text-[24px] font-black icon" aria-hidden="true">+</span>
+                </button>
+                <div class="px-6 pb-6 text-[15px] text-slate-200 font-medium hidden content leading-relaxed">
+                  Sim! Além de projetos completos por ambiente, executamos instalações, adequações e montagem técnica sob consulta.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-20 bg-slate-50 border-t-2 border-slate-200" aria-labelledby="contato-heading">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <div class="lg:col-span-5">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-10 h-[3px] bg-amber-600 rounded-full" aria-hidden="true"></span>
+              <span class="text-[14px] font-black tracking-widest text-amber-700 uppercase">Canais Diretos</span>
+            </div>
+            <h2 id="contato-heading" class="text-[32px] md:text-[42px] font-black text-slate-950 tracking-tight leading-[1.1] mb-5">
+              Fale com a GS Multiserviços.
+            </h2>
+            <p class="text-[17px] text-slate-700 leading-relaxed font-medium mb-8">
+              Atendimento em Campinas e Região Metropolitana. Solicite sua visita ou orçamento pelo WhatsApp.
+            </p>
+
+            <div class="space-y-4">
+              <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Vim pelo site da GS Multiserviços." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 bg-white rounded-2xl border-2 border-slate-200 hover:border-emerald-500 transition-colors shadow-md min-h-[64px]">
+                <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                  <i class="bi bi-whatsapp text-2xl"></i>
+                </div>
+                <div>
+                  <span class="text-[14px] text-slate-600 font-bold block">WhatsApp &amp; Telefone</span>
+                  <span class="text-[20px] font-black text-emerald-700" data-phone-display>(19) 99999-9999</span>
+                </div>
+              </a>
+
+              <div class="flex items-start gap-4 p-5 bg-white rounded-2xl border-2 border-slate-200 shadow-md">
+                <div class="w-12 h-12 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">
+                  <i class="bi bi-geo-alt-fill text-2xl"></i>
+                </div>
+                <div>
+                  <span class="text-[14px] text-slate-600 font-bold block">Área de Atendimento</span>
+                  <span class="text-[16px] font-bold text-slate-950 block">Campinas &amp; Região Metropolitana</span>
+                  <span class="text-[14px] text-slate-600 font-medium">Campinas, Hortolândia, Sumaré, Valinhos e Paulínia</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl overflow-hidden border-2 border-slate-300 shadow-lg h-[240px]">
+              <iframe
+                title="Mapa Campinas e Região - GS Multiserviços"
+                src="https://maps.google.com/maps?q=Campinas,+SP&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white p-6 md:p-10 rounded-[28px] border-2 border-slate-200 shadow-2xl">
+            <h3 class="text-[26px] md:text-[32px] font-black text-slate-950 mb-1">Solicite seu Orçamento</h3>
+            <p class="text-[15px] text-slate-600 font-bold mb-6">Envie seus dados para agilizar o atendimento pelo WhatsApp.</p>
+
+            <form id="express-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-name" class="block text-[15px] font-extrabold text-slate-800 mb-1">Seu Nome:</label>
+                  <input type="text" id="form-name" required placeholder="Ex: Marcelo Costa" class="w-full font-semibold px-4 py-3.5 min-h-[52px] bg-slate-50 border-2 border-slate-300 rounded-xl focus:bg-white focus:border-amber-600 focus:outline-none transition-colors" />
+                </div>
+                <div>
+                  <label for="form-phone" class="block text-[15px] font-extrabold text-slate-800 mb-1">Seu WhatsApp:</label>
+                  <input type="tel" id="form-phone" required placeholder="(19) 99999-9999" class="w-full font-semibold px-4 py-3.5 min-h-[52px] bg-slate-50 border-2 border-slate-300 rounded-xl focus:bg-white focus:border-amber-600 focus:outline-none transition-colors" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-neighborhood" class="block text-[15px] font-extrabold text-slate-800 mb-1">Cidade / Bairro:</label>
+                  <input type="text" id="form-neighborhood" required placeholder="Ex: Campinas, Hortolândia, Sumaré..." class="w-full font-semibold px-4 py-3.5 min-h-[52px] bg-slate-50 border-2 border-slate-300 rounded-xl focus:bg-white focus:border-amber-600 focus:outline-none transition-colors" />
+                </div>
+                <div>
+                  <label for="form-service" class="block text-[15px] font-extrabold text-slate-800 mb-1">Serviço ou Ambiente:</label>
+                  <select id="form-service" class="w-full font-bold px-4 py-3.5 min-h-[52px] bg-slate-50 border-2 border-slate-300 rounded-xl focus:bg-white focus:border-amber-600 focus:outline-none transition-colors">
+                    <option value="Cozinha Planejada">Cozinha Sob Medida</option>
+                    <option value="Closet / Dormitório">Closets &amp; Dormitórios</option>
+                    <option value="Salas & Painéis Ripados">Salas &amp; Painéis Ripados</option>
+                    <option value="Área Gourmet">Área Gourmet</option>
+                    <option value="Banheiros & Lavabos">Banheiros &amp; Lavabos</option>
+                    <option value="Home Office & Montagem Técnica">Home Office &amp; Montagem</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="form-details" class="block text-[15px] font-extrabold text-slate-800 mb-1">Detalhes:</label>
+                <textarea id="form-details" rows="3" placeholder="Descreva o ambiente, projeto ou instalação desejada..." class="w-full font-semibold px-4 py-3 bg-slate-50 border-2 border-slate-300 rounded-xl focus:bg-white focus:border-amber-600 focus:outline-none transition-colors"></textarea>
+              </div>
+
+              <button type="submit" class="w-full min-h-[60px] bg-amber-400 hover:bg-slate-950 text-slate-950 hover:text-amber-400 border-2 border-amber-400 hover:border-slate-950 font-black text-[17px] md:text-[18px] py-4 rounded-xl shadow-xl hover:scale-[1.01] active:scale-[0.99] transition-all duration-200 flex items-center justify-center gap-3 select-none">
+                <i class="bi bi-whatsapp text-2xl" aria-hidden="true"></i>
+                <span>SOLICITAR ORÇAMENTO NO WHATSAPP</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#09090B] text-white pt-14 pb-10 border-t-2 border-slate-800" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 pb-10 border-b border-slate-800">
+        <div class="md:col-span-5">
+          <div class="mb-4">
+            <span class="font-black text-[20px] tracking-tight text-white uppercase block leading-none">GS <span class="text-amber-400">Multiserviços</span></span>
+            <span class="text-[13px] text-slate-400 font-bold block mt-1.5">Móveis Planejados &amp; Soluções Sob Medida</span>
+          </div>
+          <p class="text-[15px] text-slate-300 font-medium leading-relaxed max-w-md">
+            Atendimento em Campinas e região para móveis sob medida, montagem técnica e projetos residenciais ou comerciais.
+          </p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-[16px] font-black text-amber-400 uppercase tracking-wider mb-4">Navegação</h4>
+          <ul class="space-y-1.5 text-[15px] font-bold text-slate-300">
+            <li><a href="#inicio" class="hover:text-amber-400 transition-colors py-1 inline-block">Início</a></li>
+            <li><a href="#sobre-nos" class="hover:text-amber-400 transition-colors py-1 inline-block">Sobre</a></li>
+            <li><a href="#ambientes" class="hover:text-amber-400 transition-colors py-1 inline-block">Ambientes</a></li>
+            <li><a href="#diferenciais" class="hover:text-amber-400 transition-colors py-1 inline-block">Diferenciais</a></li>
+            <li><a href="#duvidas" class="hover:text-amber-400 transition-colors py-1 inline-block">Dúvidas (FAQ)</a></li>
+            <li><a href="#contato" class="hover:text-amber-400 transition-colors py-1 inline-block">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4">
+          <h4 class="text-[16px] font-black text-amber-400 uppercase tracking-wider mb-4">Campinas &amp; Região</h4>
+          <div class="space-y-3 mb-5">
+            <div class="flex items-start gap-3 text-slate-200">
+              <i class="bi bi-geo-alt-fill text-amber-400 text-lg flex-shrink-0 mt-0.5" aria-hidden="true"></i>
+              <span class="text-[15px] font-medium">Campinas &bull; Hortolândia &bull; Sumaré &bull; Valinhos</span>
+            </div>
+            <div class="flex items-center gap-3 text-slate-200">
+              <i class="bi bi-telephone-fill text-amber-400 text-lg flex-shrink-0" aria-hidden="true"></i>
+              <span class="text-[16px] font-bold text-white" data-phone-display>(19) 99999-9999</span>
+            </div>
+          </div>
+          <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Vim pelo site da GS Multiserviços." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-amber-400 hover:bg-white text-slate-950 font-black text-[15px] px-6 py-3 min-h-[48px] rounded-full transition-all duration-200 shadow-lg select-none">
+            <i class="bi bi-whatsapp text-lg" aria-hidden="true"></i>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-[14px] text-slate-400 font-semibold text-center md:text-left">
+        <div>GS Multiserviços &copy;&nbsp;2026. Todos os direitos reservados.</div>
+        <div>Campinas &bull; Região Metropolitana</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-4">
+    <a href="https://wa.me/5519999999999" data-wa-msg="Olá! Vim pelo site da GS Multiserviços." target="_blank" rel="noopener noreferrer" class="w-16 h-16 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all relative border-2 border-white/80" aria-label="Iniciar conversa com GS Multiserviços no WhatsApp">
+      <span class="absolute inset-0 rounded-full bg-[#25D366] opacity-40 animate-ping pointer-events-none" aria-hidden="true"></span>
+      <i class="bi bi-whatsapp text-[32px] text-white relative z-10" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <script>
+    // ATENÇÃO: Atualize apenas os dados abaixo caso confirme o telefone/WhatsApp oficial da GS Multiserviços de marcenaria.
+    const SITE_CONFIG = {
+      whatsappDigits: '5519999999999',
+      phoneDisplay: '(19) 99999-9999',
+    };
+
+    document.querySelectorAll('[data-wa-msg]').forEach((el) => {
+      const msg = el.getAttribute('data-wa-msg') || '';
+      el.setAttribute('href', `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(msg)}`);
+    });
+    document.querySelectorAll('[data-tel-link]').forEach((el) => {
+      el.setAttribute('href', `tel:${SITE_CONFIG.whatsappDigits.replace(/^55/, '')}`);
+    });
+    document.querySelectorAll('[data-phone-display]').forEach((el) => {
+      el.textContent = SITE_CONFIG.phoneDisplay;
+    });
+
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const menuOpenIcon = document.getElementById('menuOpenIcon');
+    const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.classList.contains('hidden');
+        mobileDrawer.classList.toggle('hidden', isOpen);
+        menuOpenIcon.classList.toggle('hidden', !isOpen);
+        menuCloseIcon.classList.toggle('hidden', isOpen);
+        mobileBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      mobileDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          menuOpenIcon.classList.remove('hidden');
+          menuCloseIcon.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileDrawer.classList.contains('hidden')) {
+          mobileDrawer.classList.add('hidden');
+          menuOpenIcon.classList.remove('hidden');
+          menuCloseIcon.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    function toggleFaq(button) {
+      const container = button.parentElement;
+      const content = container.querySelector('.content');
+      const icon = button.querySelector('.icon');
+      const isOpen = !content.classList.contains('hidden');
+
+      document.querySelectorAll('#faq-accordion .content').forEach((c) => c.classList.add('hidden'));
+      document.querySelectorAll('#faq-accordion button').forEach((b) => b.setAttribute('aria-expanded', 'false'));
+      document.querySelectorAll('#faq-accordion .icon').forEach((i) => {
+        i.textContent = '+';
+      });
+
+      if (!isOpen) {
+        content.classList.remove('hidden');
+        button.setAttribute('aria-expanded', 'true');
+        icon.textContent = '\u2212';
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('form-name').value;
+      const phone = document.getElementById('form-phone').value;
+      const neighborhood = document.getElementById('form-neighborhood').value;
+      const service = document.getElementById('form-service').value;
+      const details = document.getElementById('form-details').value;
+
+      const message =
+        `*SOLICITAÇÃO DE ORÇAMENTO - GS MULTISERVIÇOS*\n\n` +
+        `Nome: ${name}\n` +
+        `WhatsApp: ${phone}\n` +
+        `Cidade / Bairro: ${neighborhood}\n` +
+        `Serviço: ${service}\n` +
+        `Detalhes: ${details || 'Gostaria de solicitar um orçamento.'}`;
+
+      window.open(`https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    }
+  </script>
+</body>
+</html>

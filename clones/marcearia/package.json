@@ -1,0 +1,9 @@
+{
+  "name": "clones-marcenaria-previas",
+  "version": "1.0.0",
+  "description": "Servidor local para central de prévias de marcenaria (base Sellu) em clones/marcearia/",
+  "scripts": {
+    "dev": "node ./_shared/static-server.cjs 3004",
+    "start": "node ./_shared/static-server.cjs 3004"
+  }
+}

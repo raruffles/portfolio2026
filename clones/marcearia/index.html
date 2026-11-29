@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prévias Marcenaria &amp; Ambientes | Base Sellu Marcenaria</title>
+  <meta name="description" content="Central local de prévias de sites sob o modelo Sellu Marcenaria para clientes de Campinas, Região Metropolitana e Vale do Paraíba." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3efe8;
+      --surface: #fbf9f6;
+      --surface-alt: #ede8e3;
+      --ink: #1f1a17;
+      --muted: #55483f;
+      --border: rgba(85, 72, 63, 0.16);
+      --accent: #3a3028;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.25rem;
+      padding-bottom: 1.75rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .kicker {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #786c63;
+      margin-bottom: 0.45rem;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(32px, 4.5vw, 52px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+    }
+    .note-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 520px;
+    }
+    .note-box code {
+      display: inline-block;
+      margin-top: 0.35rem;
+      background: var(--surface-alt);
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .region-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #6e6259;
+      margin: 2rem 0 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(31, 26, 23, 0.08);
+    }
+    .card-thumb {
+      height: 150px;
+      overflow: hidden;
+      position: relative;
+      background: var(--surface-alt);
+    }
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(31, 26, 23, 0.88);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+    }
+    .badge.warn {
+      background: #8a5314;
+    }
+    .card-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      flex: 1;
+    }
+    .card-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .card-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .card-facts {
+      font-size: 13.5px;
+      color: #443b35;
+      line-height: 1.5;
+      margin-bottom: 0.5rem;
+    }
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      gap: 0.65rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(85, 72, 63, 0.1);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.65rem 1.15rem;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fff;
+      flex: 1;
+    }
+    .btn:hover { background: var(--accent); }
+    .btn-ghost {
+      background: var(--surface-alt);
+      color: var(--ink);
+      flex: 0 0 auto;
+    }
+    .btn-ghost:hover { background: #e1d9d0; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="kicker">Clones · Base Sellu Marcenaria (Somente Nome no Cabeçalho)</div>
+        <h1>Central de Prévias Locais</h1>
+      </div>
+      <div class="note-box">
+        <strong>Funciona direto no navegador ou em servidor local:</strong>
+        Dê dois cliques em <code>INICIAR_PREVIAS.bat</code> ou execute no terminal desta pasta:<br />
+        <code>npm start</code>
+      </div>
+    </header>
+
+    <h2 class="region-title">Campinas, RMC &amp; Região</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/cozinhas-planejadas.png" alt="Prévia Pallin Móveis Planejados" />
+          <span class="badge">Valinhos &amp; Campinas</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Pallin Móveis Planejados</h3>
+          <div class="card-meta">Rua Campos Salles, 953 · Valinhos - SP · (19) 99236-1212</div>
+          <p class="card-facts">Jonatas Pallin Móveis Planejados (CNPJ 21.786.213/0001-60). Cabeçalho tipográfico sem logo, modal de 4 etapas e WhatsApp direto.</p>
+          <div class="card-actions">
+            <a class="btn" href="./pallin-moveis/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/port-01.png" alt="Prévia Della Móveis Planejados" />
+          <span class="badge">Campinas · Desde 2002</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Della Móveis Planejados</h3>
+          <div class="card-meta">Av. Camargo Andrade, 777 · Jd. Chapadão · (19) 98118-8557</div>
+          <p class="card-facts">Showroom Boa Vista Planejados desde 2002, 10 anos de garantia de fábrica, entrega em até 45 dias úteis e apresentação presencial.</p>
+          <div class="card-actions">
+            <a class="btn" href="./della-moveis/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+
+<article class="card">
+        <div class="card-thumb">
+          <img src="./decora-new-moveis/referencia/port-01.png" alt="Prévia Decora New Móveis Planejados" />
+          <span class="badge">DDD 19 · Valinhos · Aberto até 17:00</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Decora New Móveis Planejados</h3>
+          <div class="card-meta">Rua Ferdinando Borin, 365 · Jardim Alto da Boa Vista · Valinhos - SP · CEP 13272-100</div>
+          <p class="card-facts">WhatsApp: <strong>(19) 99132-7107</strong> · Aberto · Fecha às 17:00. Móveis planejados sob medida com alto padrão de acabamento, atendimento consultivo e apresentação presencial.</p>
+          <div class="card-actions">
+            <a class="btn" href="./decora-new-moveis/index.html">Abrir Prévia Decora New Móveis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/home-theaters.png" alt="Prévia Desigual Design Marcenaria" />
+          <span class="badge">Piracicaba &amp; Campinas</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Desigual Design Marcenaria</h3>
+          <div class="card-meta">Rua General Camisão, 351 · Piracicaba · (19) 98112-4079</div>
+          <p class="card-facts">Fundada em 2014. Posicionamento autoral focado em projetos assinados por designers de interiores e arquitetos.</p>
+          <div class="card-actions">
+            <a class="btn" href="./desigual-design/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/ambientes-corporativos.png" alt="Prévia GS Multiserviços" />
+          <span class="badge warn">Campinas · Confirmar WhatsApp</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">GS Multiserviços</h3>
+          <div class="card-meta">Campinas &amp; RMC · Formulário local ativo</div>
+          <p class="card-facts">Variação pronta de ambientes planejados e montagem integrada. Inserir o número oficial de WhatsApp da marcenaria em <code>SITE_CONFIG</code> antes de enviar ao cliente.</p>
+          <div class="card-actions">
+            <a class="btn" href="./gs-multisservicos/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <h2 class="region-title">São José dos Campos &amp; Vale do Paraíba</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/port-05.png" alt="Prévia Movelaria Portes" />
+          <span class="badge">Guaratinguetá &amp; Vale</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Movelaria Portes</h3>
+          <div class="card-meta">Rua Maria Aparecida S. Mata, 154 · (12) 99256-8795</div>
+          <p class="card-facts">Projeto 3D personalizado, medição técnica no local, entrega garantida em até 40 dias e 5 anos de garantia de fabricação.</p>
+          <div class="card-actions">
+            <a class="btn" href="./movelaria-portes/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/port-06.png" alt="Prévia Pindalar Móveis" />
+          <span class="badge">Pinda, Taubaté &amp; SJC</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Pindalar Móveis &amp; Decoração</h3>
+          <div class="card-meta">Rua Takao Domoto, 56 · Pindamonhangaba · (12) 99232-2649</div>
+          <p class="card-facts">Adaptada para loja de móveis modulados, salas, colchões e utilidades do lar com atendimento digital até as 22h no Vale do Paraíba.</p>
+          <div class="card-actions">
+            <a class="btn" href="./pindalar-moveis/index.html">Abrir Prévia</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./Sellu/assets/port-02.png" alt="Modelo base Sellu" />
+          <span class="badge">Modelo Base Original</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Sellu Marcenaria</h3>
+          <div class="card-meta">Taubaté &amp; Vale do Paraíba · Referência de layout</div>
+          <p class="card-facts">Arquivo original em <code>Sellu/index.html</code> mantido intacto para comparação estrutural.</p>
+          <div class="card-actions">
+            <a class="btn btn-ghost" href="./Sellu/index.html">Ver Modelo Original</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Todas as 6 variações utilizam <code>../_shared/sellu-theme.css</code>, <code>../_shared/sellu-runtime.js</code> e imagens em <code>../Sellu/assets/</code>.</span>
+      <span>Sem imagens de logo no cabeçalho · Apenas nome e região.</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "dietitian-dish-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone local e independente do site Dietitian Dish",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3006 -c-1",
+    "start": "npx -y http-server . -p 3006 -c-1"
+  }
+}

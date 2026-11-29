@@ -1,0 +1,10 @@
+{
+  "name": "lenval-properties-project-j-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone local e independente do site Lenval Properties (Project J)",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3002 -c-1",
+    "start": "npx -y http-server . -p 3002 -c-1"
+  }
+}

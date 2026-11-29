@@ -1,0 +1,97 @@
+<!-- ==============================================================
+     COMPONENTE: CLUSTER DE MACRONUTRIENTES / STATS CIRCULARES (MORE NUTRITION)
+     Finalidade: Comunicação visual ultrarrápida de métricas nutricionais em produtos ou planos.
+     Inspiração: More Nutrition (Matcha Latte stats: 20G Protein, 85MG Cafeína, 95% Menos Açúcar)
+     ============================================================== -->
+
+<div class="nutrition-macro-cluster">
+  <div class="macro-badge macro-badge-1">
+    <span class="macro-val">20<span class="macro-unit">g</span></span>
+    <span class="macro-desc">de Proteína</span>
+  </div>
+  <div class="macro-badge macro-badge-2">
+    <span class="macro-val">95<span class="macro-unit">%</span></span>
+    <span class="macro-desc">Menos Açúcar</span>
+  </div>
+  <div class="macro-badge macro-badge-3">
+    <span class="macro-val">85<span class="macro-unit">mg</span></span>
+    <span class="macro-desc">de Cafeína</span>
+  </div>
+</div>
+
+<style>
+.nutrition-macro-cluster {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .nutrition-macro-cluster {
+    position: relative;
+    width: 240px;
+    height: 320px;
+  }
+  
+  .macro-badge-1 { top: 10px; left: 10px; }
+  .macro-badge-2 { top: 110px; left: -20px; }
+  .macro-badge-3 { top: 210px; left: 20px; }
+}
+
+.macro-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #1E4324;
+  box-shadow: 0 10px 25px -4px rgba(30, 67, 36, 0.12);
+  border: 1px solid rgba(30, 67, 36, 0.08);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .macro-badge {
+    position: absolute;
+  }
+}
+
+.macro-badge:hover {
+  transform: scale(1.08) translateY(-4px);
+  box-shadow: 0 16px 32px -4px rgba(30, 67, 36, 0.18);
+}
+
+.macro-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.macro-unit {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-left: 1px;
+}
+
+.macro-desc {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #5E7166;
+  margin-top: 4px;
+  letter-spacing: 0.03em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .macro-badge {
+    transition: none !important;
+  }
+}
+</style>

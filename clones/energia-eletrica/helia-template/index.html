@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Helia Solar | Energia Solar Inteligente</title>
+  <meta name="description" content="Levamos a mais completa solução de energia solar para a sua casa, comércio ou indústria. Somos uma marca própria com produtos de altíssima qualidade e eficiência.">
+  <link rel="icon" href="assets/logo-helia-home.png" type="image/png">
+
+  <!-- Google Fonts: Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap & FullPage CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-theme.min.css">
+  <link rel="stylesheet" href="css/fullpage.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Custom enhancements for perfect layout and mobile responsiveness */
+    body {
+      font-family: 'Prompt', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+      overflow-x: hidden;
+      background-color: #0b1a2d;
+    }
+
+    #bloco01-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: -1;
+      object-fit: cover;
+      background: url('assets/banner-video-placa-solar-helia.jpg') no-repeat center center / cover;
+    }
+
+    .header {
+      background: rgba(11, 26, 45, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+      z-index: 9999;
+    }
+
+    .navbar-brand img {
+      max-height: 48px;
+      width: auto;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 9999;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+    .floating-whatsapp:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+      color: #fff;
+    }
+    .floating-whatsapp svg {
+      width: 34px;
+      height: 34px;
+      fill: currentColor;
+    }
+
+    /* Slideshow transitions */
+    .mySlides {
+      display: none;
+      animation: fadeEffect 0.8s;
+    }
+    @keyframes fadeEffect {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    /* Mobile Menu Polish & Zero Horizontal Overflow */
+    @media (max-width: 900px) {
+      body, html {
+        overflow-x: hidden !important;
+      }
+      .next {
+        right: 0 !important;
+      }
+      .prev {
+        left: 0 !important;
+      }
+      .slideshow-container {
+        max-width: 100% !important;
+        overflow: hidden !important;
+      }
+      .slideshow-inner {
+        padding: 0 35px !important;
+      }
+      #fullpage {
+        overflow-y: visible !important;
+        overflow-x: hidden !important;
+      }
+      .fp-section {
+        height: auto !important;
+        min-height: 100vh;
+        padding: 80px 0 40px !important;
+      }
+      .navbar-collapse {
+        background: #0b1a2d !important;
+        border-top: 1px solid rgba(255,255,255,0.1);
+      }
+      .navbar-nav > li > a {
+        padding: 12px 20px !important;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay loop muted playsinline poster="assets/banner-video-placa-solar-helia.jpg" id="bloco01-video" style="position:fixed; right:0; bottom:0; min-width:100%; min-height:100%; width:auto; height:auto; z-index:-1; object-fit:cover; background-size:cover;">
+    <source src="https://www.heliasolar.com.br/wp-content/uploads/2021/02/video_HELIA_site2_x264.mp4" type="video/mp4">
+  </video>
+
+  <header class="container-fluid navbar-fixed-top header">
+            <div class="container">
+					<nav class="navbar">
+						<div class="navbar-header">
+							<button class="navbar-toggle" id="nav-toggle" type="button" data-toggle="collapse" data-target="#main-nav" aria-expanded="true"> 
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+
+							<a class="navbar-brand" href="#bloco01"><img src="assets/logo-helia-home.png" class="img-responsive" border="0"></a>
+						
+</div>
+
+<div id="main-nav" class="navbar-collapse open collapse in" aria-expanded="true" style=""><ul id="menu-menu-1" class="nav navbar-nav navbar-centered"><li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-191" class="meu-menu menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-5 current_page_item menu-item-191 active"><a title="Home" href="#bloco01">Home</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-198" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-198"><a title="Sobre" href="#bloco02">Sobre</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-199" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-199"><a title="Soluções" href="#bloco04">Soluções</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-195" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-195"><a title="Financiamento" href="#bloco05">Financiamento</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-542" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-542"><a title="Simulador" href="#bloco03">Simulador</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-192" class="meu-menu menu-item menu-item-type-post_type menu-item-object-page menu-item-192"><a title="Blog" href="#bloco06">Blog</a></li>
+<li itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement" id="menu-item-193" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-193"><a title="Contato" href="#footer">Contato</a></li>
+</ul></div>
+
+					</nav>
+            </div>
+        </header>
+
+  <div id="fullpage">
+    <div class="container-fluid section text-center fp-section active fp-table fp-completely" id="bloco01"  >
+				<div class="container full-size-1">
+					<div class="col-md-12 col-xs-12">
+							<div class="row">
+								
+                            </div>
+                    </div>
+				</div>
+             <div class="info-banner-1"><img src="assets/Inserir-um-subtitulo-1.png" class="img-responsive center-block" border="0"></div>
+		</div>
+    <div class="container-fluid section" id="bloco02"  >
+				<div class="full-size-2">
+						<div class="col-md-8 col-xs-12">
+							<div class="row">
+								<div class="video-embed">
+									<div class="col-md-12 col-xs-12 videowrapper">
+                                        <iframe class="video-embed" src="https://www.youtube.com/embed/g7mc6ommkYM?autoplay=1&amp;modestbranding=1&amp;showinfo=0&amp;enablejsapi=1" id="video" allowscriptaccess="always" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen="" data-gtm-yt-inspected-8="true" title="Conheça a HELIA!"></iframe>
+                                    </div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-xs-12 bloco-video-home">
+							<div class="row">
+								<div class="tit-sobre-home">
+								Sobre nós								</div>
+								<div class="txt-sobre-home">
+								<p>Levamos a mais completa solução<br>
+de <strong>energia solar</strong> para a sua casa,<br>
+comércio ou indústria.</p>
+<p>Somos uma marca própria com produtos de altíssima qualidade,<br>
+onde desenvolvemos e instalamos sistemas fotovoltaicos, com suporte<br>
+exclusivo e especializado.</p>
+<p>&nbsp;</p>
+<p>Endereço: R. Cambacica, 520 – sala 401 – Parque dos Resedás &nbsp;– Campinas, SP – CEP: 13097-160</p>
+								</div>
+								<div class="btn-home-1">
+									<a href="https://www.heliasolar.com.br/simulador/" class="btn-tipo-1">Faça uma simulação e conheça</a>
+								</div>
+							</div>
+						</div>	
+				</div>
+        </div>
+    <div class="container-fluid section text-center" id="bloco03"  >
+				<div class="container full-size-3">
+						<div class="col-md-12 col-xs-12">
+							<div class="row">
+								<div class="col-md-12 col-xs-12 tit-blocos cor-bco">
+									Motivos para escolher nosso sistema								</div>
+								<div class="col-md-12 col-xs-12 slider-wrap">
+									<div class="slideshow-container">
+                                    <div class="slideshow-inner">
+                                                                                                        <div class="mySlides fadeslide" style="display: none;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-03.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Portfólio de produtos<br>
+completo, com<br>
+tecnologia e design<br>
+exclusivos.</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                                                        <div class="mySlides fadeslide" style="display: block;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-06.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Garantia acima da<br>
+média do mercado com<br>
+produtos de alta<br>
+performance.</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                                                        <div class="mySlides fadeslide" style="display: none;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-08.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Conte com uma<br>
+equipe especializada<br>
+para atender você sempre</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                                                        <div class="mySlides fadeslide" style="display: none;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-02.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Suporte técnico para<br>
+desenvolver projetos<br>
+completos.</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                                                        <div class="mySlides fadeslide" style="display: none;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-07.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Soluções voltadas para<br>
+casas, comércios e<br>
+indústrias</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                                                        <div class="mySlides fadeslide" style="display: none;">
+                                                                  <div class="col-md-12 col-xs-12 box-carousel">
+                                                                  <div class="col-md-7 col-xs-12"><img src="assets/carousel-home-09.png" class="img-responsive pull-right"></div>
+                                                                  <div class="col-md-5 col-xs-12 text-item-carousel"><p>Condições<br>
+diferenciadas<br>
+e acessíveis</p>
+</div>
+                                                                  </div>
+                                                                  </div>
+                                                                          </div>
+
+
+                                      <a class="prev" onclick="plusSlides(-1)"><img src="assets/seta-prev.png" class="img-responsive" border="0"></a>
+                                      <a class="next" onclick="plusSlides(1)"><img src="assets/seta-next.png" class="img-responsive" border="0"></a>
+                                    </div>
+                                    <br>
+
+
+                                    <div class="hidden-xs" style="text-align: center;">
+                                                                          
+                                    <div class="dot                      " onclick="currentSlide(1)"><img src="assets/carousel-home-03.png" class="img-responsive" border="0"></div>
+                                                                        
+                                    <div class="dot                      active1" onclick="currentSlide(2)"><img src="assets/carousel-home-06.png" class="img-responsive" border="0"></div>
+                                                                        
+                                    <div class="dot                     " onclick="currentSlide(3)"><img src="assets/carousel-home-08.png" class="img-responsive" border="0"></div>
+                                                                        
+                                    <div class="dot                     " onclick="currentSlide(4)"><img src="assets/carousel-home-02.png" class="img-responsive" border="0"></div>
+                                                                        
+                                    <div class="dot                     " onclick="currentSlide(5)"><img src="assets/carousel-home-07.png" class="img-responsive" border="0"></div>
+                                                                        
+                                    <div class="dot                     " onclick="currentSlide(6)"><img src="assets/carousel-home-09.png" class="img-responsive" border="0"></div>
+                                                                        </div>
+                                </div>
+							</div>
+						</div>	
+				</div>
+        </div>
+    <div class="container-fluid section" id="bloco04"  >
+				<div class="full-size-4">
+						<div class="col-md-12 col-xs-12">
+							<div class="row">
+								<div class="col-md-4 col-xs-12 tit-solucoes">
+								Soluções para:								</div>
+								<div class="col-md-8 col-xs-12 wrap-banners-home">
+                                      
+									<a href="/contato"><div class="banners-home"><img src="assets/banner-sua-casa-residencial-iluminacao.png" class="img-responsive" border="0"></div>
+
+                                     </a>  
+									<a href="/contato"><div class="banners-home"><img src="assets/banner-sua-empresa-iluminacao.png" class="img-responsive" border="0"></div>
+
+                                     </a>  
+									<a href="/contato"><div class="banners-home"><img src="assets/banner-fazenda-solar-helia-iluminacao.png" class="img-responsive" border="0"></div>
+
+                                     </a>  
+								</div>
+							</div>
+						</div>	
+				</div>
+        </div>
+    <div class="container-fluid section" id="bloco05" style="background-image: url(&quot;&quot;); height: 844px;" >
+				<div class="container full-size-5">
+						<div class="col-md-12 col-xs-12 tit-integradores">
+							<div class="row">
+								<div class="col-md-12 col-xs-12">
+									<div class="txt-integradores">Energia limpa e economia!</div>
+									<div class="txt2-integradores"><p>Nós temos energia de sobra para levar as melhores soluções<br>
+de energia solar para você. Com um sistema próprio,<br>
+levamos tecnologia avançada para você economizar e<br>
+garantir a geração de energia sustentável.</p>
+<p>Garantimos sua satisfação do início ao fim.</p>
+<p>Se interessou?</p>
+</div>
+									<div class="btn-integradores"><a href="https://www.heliasolar.com.br/contato/" class="btn-tipo-2">Converse com a nossa equipe e saiba mais!</a></div>
+								</div>
+
+							</div> 
+						</div>	   
+				</div>
+        </div>
+    <div class="container-fluid section" id="bloco06"  >
+				<div class="container full-size-6">
+						<div class="col-md-12 col-xs-12">
+							<div class="row">
+								<div class="col-xs-12 tit-blog-home visible-xs">
+									Blog
+								</div>
+								<div class="col-md-8 col-xs-12">
+									<div class="blog-home-wrap">
+
+ 									   										<div class="box-materia">
+											<div class="blog-data">05/fev/2021</div>
+											<div class="thumb-blog-home"><img src="assets/Thumbnail-Conteudo-1-Por-que-a-energia-solar-e-o-futuro.png" class="img-responsive" border="0"></div>
+											<div class="text-blog">
+												<div class="box-desc-materia">
+													<div class="tit-materia">Por que energia solar é o futuro?</div>
+													<div class="txt-materia"><p>Já imaginou ter uma fonte de energia renovável, limpa e que existe em praticamente todo o planeta?</p>
+</div>
+												</div>
+												<div class="box-btn-leia"><a href="https://www.heliasolar.com.br/2021/02/05/por-que-energia-solar-e-o-futuro/" class="btn-tipo-3">Leia mais</a></div>
+											</div>
+										</div>
+									    										<div class="box-materia">
+											<div class="blog-data">05/fev/2021</div>
+											<div class="thumb-blog-home"><img src="assets/Thumbnail-Conteudo-2-O-potencial-da-energia-solar-no-Brasil.png" class="img-responsive" border="0"></div>
+											<div class="text-blog">
+												<div class="box-desc-materia">
+													<div class="tit-materia">O potencial da energia solar no Brasil</div>
+													<div class="txt-materia"><p>Você provavelmente já conhece muitas vantagens da energia solar.</p>
+</div>
+												</div>
+												<div class="box-btn-leia"><a href="https://www.heliasolar.com.br/2021/02/05/titulo-da-materia-em-destaque-4/" class="btn-tipo-3">Leia mais</a></div>
+											</div>
+										</div>
+									    										<div class="box-materia">
+											<div class="blog-data">05/fev/2021</div>
+											<div class="thumb-blog-home"><img src="assets/Thumbnail-Conteudo-3-Energia-solar-para-todos.png" class="img-responsive" border="0"></div>
+											<div class="text-blog">
+												<div class="box-desc-materia">
+													<div class="tit-materia">Energia solar para todos</div>
+													<div class="txt-materia"><p>Quando falamos sobre energia solar provavelmente você já conhece muitos benefícios que essa fonte pode gerar.</p>
+</div>
+												</div>
+												<div class="box-btn-leia"><a href="https://www.heliasolar.com.br/2021/02/05/titulo-da-materia-em-destaque-2/" class="btn-tipo-3">Leia mais</a></div>
+											</div>
+										</div>
+									    										<div class="box-materia">
+											<div class="blog-data">03/fev/2021</div>
+											<div class="thumb-blog-home"><img src="assets/img_blog.png" class="img-responsive" border="0"></div>
+											<div class="text-blog">
+												<div class="box-desc-materia">
+													<div class="tit-materia">TÍTULO DA MATÉRIA EM DESTAQUE</div>
+													<div class="txt-materia"><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nis</p>
+</div>
+												</div>
+												<div class="box-btn-leia"><a href="https://www.heliasolar.com.br/2021/02/03/titulo-da-materia-em-destaque/" class="btn-tipo-3">Leia mais</a></div>
+											</div>
+										</div>
+									    	
+
+
+									</div>
+								</div>
+								<div class="col-md-4 col-xs-12 tit-blog-home hidden-xs">
+									Blog
+								</div>
+							</div>
+						</div>	
+				</div>
+				
+        </div>
+    <div class="container-fluid section" id="footer"  ><!--Footer DESK-->
+			<div class="full-size-7 fix-padding-footer">
+        				<div class="container">
+					<div class="col-md-6 col-xs-12 box-canais txt-canais-footer"><p>Fale com a nossa equipe através dos canais oficiais:</p>
+</div>
+					<div class="col-md-6 col-xs-12 box-canais">
+						<div>
+							<div class="box-footer-canais"><img src="assets/logo-whats-footer.png" class="logo-footer" border="0"> (19) 99491-8436</div>
+							<div class="box-footer-canais"><img src="assets/logo-email-footer.png" class="logo-footer" border="0"> comercial@heliasolar.com.br</div>
+						</div>
+					</div>
+				</div>
+				<div class="row menu-footer">
+						<div class="container pad-rodape">
+                            <div class="col-md-3 col-xs-12">
+                                <div class="item-menu-footer">
+                                    <img src="assets/logo-helia-footer.png" class="img-responsive" border="0">
+									<div class="linha-footer"></div>
+									<div class="social-bar">
+										<a href="https://www.facebook.com/heliasolarbrasil" target="_blank"><img src="assets/redes-sociais-facebook-logo.png" class="ico-social-footer" border="0"></a>
+										<a href="https://www.instagram.com/heliasolar/" target="_blank"><img src="assets/redes-sociais-instagram-logo.png" class="ico-social-footer" border="0"></a>
+										<a href="https://www.youtube.com/channel/UCnbqaN3bA86X-F7fTlBG-rg/" target="_blank"><img src="assets/redes-sociais-youtube-logo.png" class="ico-social-footer" border="0"></a>
+										<a href="https://br.pinterest.com/heliasolarbr" target="_blank"><img src="assets/redes-sociais-pinterest-logo.png" class="ico-social-footer" border="0"></a>
+										<a href="https://www.linkedin.com/company/heliasolarbr/" target="_blank"><img src="assets/redes-sociais-linkedin-logo.png" class="ico-social-footer" border="0"></a>
+									</div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-xs-12">
+                                <div class="item-menu-footer">
+                                    <img src="assets/Selo-ABSOLAR.png" class="selo-footer1" border="0">
+									<img src="assets/Selo-ABGD.png" class="selo-footer" border="0">
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-xs-12 block-footer">
+                                <div class="item-menu-footer">
+                                    <ul>
+                                       <div class="widgetizedArea"><div class="menu-menu-footer-container"><ul id="menu-menu-footer" class="menu"><li id="menu-item-208" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-5 current_page_item menu-item-208"><a href="#bloco01" aria-current="page">Home</a></li>
+<li id="menu-item-202" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-202"><a href="#bloco05">Financiamento</a></li>
+<li id="menu-item-206" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-206"><a href="#bloco02">Sobre a Helia</a></li>
+<li id="menu-item-201" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-201"><a href="#bloco06">Blog</a></li>
+<li id="menu-item-205" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-205"><a href="#bloco04">Soluções</a></li>
+<li id="menu-item-200" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-200"><a href="#footer">Contato</a></li>
+<li id="menu-item-535" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-535"><a href="#bloco03">Simulador</a></li>
+</ul></div></div>                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-2 col-xs-12">
+                                <div class="box-footer-chat">
+                                    <a href="/homolog/contato" class="chat-box"><img src="assets/chat-ajuda-helia.png" class="img-responsive" border="0"></a>
+                                </div>
+                            </div>
+						</div>
+						<div class="col-md-12 col-xs-12 div-copyright">Helia Solar - Todos os direitos reservados 2021</div>
+					</div>
+                                                				</div>
+        </div>
+  </div>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="https://api.whatsapp.com/send?phone=5519994918436&text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Helia%20Solar%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" class="floating-whatsapp" aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.087-.177.182-.076.355.101.173.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.072.043.419-.101.824z"/>
+    </svg>
+  </a>
+
+  <!-- Core Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/fullpage.js"></script>
+
+  <script>
+    // Smooth Anchor Scroll & Navigation
+    $(document).ready(function() {
+      $('.navbar-nav a[href^="#"]').on('click', function(e) {
+        var target = $(this).attr('href');
+        if (target && target.length > 1 && $(target).length) {
+          e.preventDefault();
+          if (window.myFullpage && window.innerWidth > 900) {
+            var index = $(target).index() + 1;
+            myFullpage.moveTo(index);
+          } else {
+            $('html, body').animate({
+              scrollTop: $(target).offset().top - 70
+            }, 800);
+          }
+          // Close mobile menu if open
+          if ($('.navbar-collapse').hasClass('in')) {
+            $('.navbar-toggle').click();
+          }
+        }
+      });
+    });
+
+    // Slideshow Logic for Bloco 03
+    var slideIndex = 1;
+    var myTimer;
+    var slideshowContainer;
+
+    window.addEventListener("load", function() {
+      showSlides(slideIndex);
+      myTimer = setInterval(function() { plusSlides(1); }, 4000);
+
+      slideshowContainer = document.querySelector('.slideshow-container') || document.querySelector('.slideshow-inner');
+      if (slideshowContainer) {
+        slideshowContainer.addEventListener('mouseenter', pause);
+        slideshowContainer.addEventListener('mouseleave', resume);
+      }
+    });
+
+    function plusSlides(n) {
+      clearInterval(myTimer);
+      if (n < 0) {
+        showSlides(slideIndex -= 1);
+      } else {
+        showSlides(slideIndex += 1);
+      }
+      myTimer = setInterval(function() { plusSlides(1); }, 4000);
+    }
+
+    function currentSlide(n) {
+      clearInterval(myTimer);
+      myTimer = setInterval(function() { plusSlides(1); }, 4000);
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides");
+      var dots = document.getElementsByClassName("dot");
+      if (slides.length === 0) return;
+      if (n > slides.length) { slideIndex = 1; }
+      if (n < 1) { slideIndex = slides.length; }
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active1", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      if (dots[slideIndex - 1]) {
+        dots[slideIndex - 1].className += " active1";
+      }
+    }
+
+    function pause() {
+      clearInterval(myTimer);
+    }
+
+    function resume() {
+      clearInterval(myTimer);
+      myTimer = setInterval(function() { plusSlides(1); }, 4000);
+    }
+
+    // Initialize FullPage.js
+    var myFullpage = new fullpage('#fullpage', {
+      licenseKey: 'OPEN-SOURCE-GPLV3-LICENSE',
+      verticalCentered: true,
+      scrollBar: true,
+      navigation: false,
+      navigationPosition: 'right',
+      responsiveWidth: 900,
+      afterResponsive: function(isResponsive) {}
+    });
+  </script>
+</body>
+</html>

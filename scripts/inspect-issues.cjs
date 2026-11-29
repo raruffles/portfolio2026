@@ -1,25 +1,23 @@
 const fs = require('fs');
-const html = fs.readFileSync('clones/dr-ricardo/index.html', 'utf8');
+const html = fs.readFileSync('clones/estetica-e-beleza/dr.ricardo-andrade/index.html', 'utf8');
 
-console.log('HTML total length:', html.length);
+// 1. Find where the mega menu / dropdown grid is
+const menuMatches = [];
+const regexMenu = /class="[^"]*nav[^"]*"|class="[^"]*dropdown[^"]*"|class="[^"]*menu[^"]*"/gi;
+console.log('Matches with menu/nav/dropdown:', (html.match(regexMenu) || []).length);
 
-// 1. Search for revealSpans or heavy scripts
-const scripts = html.match(/<script[\s\S]*?<\/script>/gi) || [];
-console.log('Total scripts:', scripts.length);
-scripts.forEach((s, i) => {
-  if (s.includes('revealSpans') || s.includes('getBoundingClientRect') || s.includes('scroll') || s.includes('split')) {
-    console.log(`Script #${i} (length ${s.length}):`);
-    console.log(s.slice(0, 500));
-    console.log('...\n-------------------------');
-  }
-});
+// Let's find "Aesthetic dentistry" occurrences with context
+let idx = 0;
+while ((idx = html.indexOf('Aesthetic dentistry', idx)) !== -1) {
+  console.log('--- AESTHETIC DENTISTRY AT', idx, '---');
+  console.log(html.substring(Math.max(0, idx - 200), Math.min(html.length, idx + 300)));
+  idx += 20;
+}
 
-// 2. Search for "the brand" or "qualidade" or "definição" in html
-const matches = [];
-const lines = html.split('\n');
-lines.forEach((line, idx) => {
-  if (line.includes('the brand') || line.includes('qualidade') || line.includes('definição') || line.includes('behind') || line.includes('noses') || line.includes('closed doors')) {
-    matches.push({ line: idx + 1, text: line.trim().slice(0, 150) });
-  }
-});
-console.log('Matches for broken hero phrases:', matches);
+// Let's find "Book an Appointment" occurrences with context
+idx = 0;
+while ((idx = html.indexOf('Book an Appointment', idx)) !== -1) {
+  console.log('--- BOOK AN APPOINTMENT AT', idx, '---');
+  console.log(html.substring(Math.max(0, idx - 150), Math.min(html.length, idx + 250)));
+  idx += 20;
+}

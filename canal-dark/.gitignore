@@ -1,0 +1,29 @@
+# Variaveis de ambiente e credenciais (NUNCA versionar)
+.env
+.env.*
+*.env
+!*.env.example
+credentials.json
+service-account*.json
+
+# Dependencias e ambientes virtuais
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Cache e arquivos temporarios de renderizacao
+.hyperframes/
+tmp/
+*.log
+
+# Midias pesadas e renders finais (versione roteiros, configs e composicoes)
+episodios/*/render/
+episodios/*/assets/raw/
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.avi
+**/*.wav
+**/*.mp3

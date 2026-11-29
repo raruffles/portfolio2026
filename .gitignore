@@ -1,6 +1,5 @@
 # ============================================================
-# REPOSITÓRIO OFICIAL: RAPHAEL LIMA (raphaelolima.com.br)
-# Contém exclusivamente: Mais Solidário, Guuh SC e O Que Me Tira O Sono
+# REPOSITÓRIO: RAPHAEL LIMA (portfolio2026 + Prévias & Clones)
 # ============================================================
 
 # 1. Dependências e builds
@@ -30,36 +29,15 @@ id_rsa.pub
 id_ed25519
 id_ed25519.pub
 
-# 3. Sites, protótipos e prévias de clientes (arquivadas na branch 'previas')
-clientes/*
-!clientes/origem-do-vale/
-!clientes/origem-do-vale.html
-previa/
-**/previa/
-previas/
-**/previas/
-!previas/lu-dias-concept/
-previa-*.html
-!previa-lu-dias-concept.html
-clones/
-**/clones/
-janousek-photos/
+# 3. Arquivos comprimidos e arquivos > 50MB (evitar limite GitHub 100MB)
+*.zip
+*.rar
+*.tar.gz
+*.7z
 xandy-alves-artes/
-guuhsc-source/
-arquitetura.html
-arquitetura.css
-arquitetura.js
-projeto-corporativo.html
-projeto-horizonte.html
-projeto-monolito.html
-projeto-valle.html
-projeto-*.html
-*dump*.html
-vivaz*
+janousek-photos/
 
-# 4. Observações internas, prospecções e listas de contatos locais
-CLIENTES_PREVIAS_OBSERVACOES.txt
-*observac*.txt
+# 4. Observações internas locais
 links_eletricistas.txt
 tabulacao*.txt
 *.tsv
@@ -69,11 +47,6 @@ tabulacao*.txt
 *.cdrt
 *.CDR
 *.CDRT
-clones/**/*.mp4
-!clones/nutri.marinaturzi/3765166132257838050_6210726821.mp4
-!clones/nutri.marinaturzi/3963093069825707725_6210726821.mp4
-!clones/nutri.marinaturzi/3845763895461452464_6210726821.mp4
-!clones/nutri.marinaturzi/3976066619620626894_6210726821.mp4
 
 # 6. IDEs, logs e sistema operacional
 .agents/

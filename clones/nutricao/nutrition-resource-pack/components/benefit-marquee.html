@@ -1,0 +1,96 @@
+<!-- ==============================================================
+     COMPONENTE: MARQUEE CONTÍNUO DE BENEFÍCIOS (LAURA DUARTE)
+     Finalidade: Quebrar o layout estático com prova de valor e autoridade constante em 60fps.
+     Inspiração: Laura Duarte (Faixa inferior: Planos flexíveis • Energia • Sem culpa)
+     ============================================================== -->
+
+<div class="benefits-marquee-container" aria-label="Destaques e benefícios da metodologia">
+  <div class="benefits-marquee-track">
+    <!-- Bloco 1 -->
+    <div class="benefits-marquee-item">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Resultados que respeitam o seu ritmo</span>
+    </div>
+    <div class="benefits-marquee-item">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <span>Planos alimentares que cabem na sua rotina</span>
+    </div>
+    <div class="benefits-marquee-item">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+      <span>Mais energia e disposição real no dia a dia</span>
+    </div>
+    <div class="benefits-marquee-item">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>Alimentação leve, saborosa e sem restrições severas</span>
+    </div>
+
+    <!-- Bloco 2 (Duplicado para loop contínuo e sem interrupções) -->
+    <div class="benefits-marquee-item" aria-hidden="true">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Resultados que respeitam o seu ritmo</span>
+    </div>
+    <div class="benefits-marquee-item" aria-hidden="true">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <span>Planos alimentares que cabem na sua rotina</span>
+    </div>
+    <div class="benefits-marquee-item" aria-hidden="true">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+      <span>Mais energia e disposição real no dia a dia</span>
+    </div>
+    <div class="benefits-marquee-item" aria-hidden="true">
+      <svg class="marquee-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>Alimentação leve, saborosa e sem restrições severas</span>
+    </div>
+  </div>
+</div>
+
+<style>
+.benefits-marquee-container {
+  overflow: hidden;
+  width: 100%;
+  background: #C8E98E; /* Tom suave de pistache / destaque */
+  color: #1A4331;
+  padding: 14px 0;
+  display: flex;
+  user-select: none;
+}
+
+.benefits-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 48px;
+  animation: marqueeLoop 24s linear infinite;
+  will-change: transform;
+}
+
+.benefits-marquee-container:hover .benefits-marquee-track {
+  animation-play-state: paused;
+}
+
+.benefits-marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.marquee-icon {
+  width: 20px;
+  height: 20px;
+  stroke: #1A4331;
+}
+
+@keyframes marqueeLoop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .benefits-marquee-track {
+    animation: none;
+    overflow-x: auto;
+  }
+}
+</style>

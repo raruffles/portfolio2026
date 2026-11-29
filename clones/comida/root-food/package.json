@@ -1,0 +1,10 @@
+{
+  "name": "root-food-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone local e independente do site Root Food",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3004 -c-1",
+    "start": "npx -y http-server . -p 3004 -c-1"
+  }
+}

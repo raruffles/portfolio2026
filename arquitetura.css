@@ -1,0 +1,2570 @@
+/* ==========================================================================
+   KRONOS ARCHITECTURE STUDIO — Design System & Stylesheet
+   Estética Autoral: Inspirada em CARGO Architecture, Kononenko e Storey
+   Direção de Arte: Minimalismo Contemporâneo de Alto Padrão (Apple / Google Style)
+   Proporção Tipográfica: Sequência de Fibonacci (16px, 21px, 34px, 55px, 89px)
+   Regra de Cores: 60-30-10 (Basalto Preto / Concreto Calcário / Vermelhão Arquitetônico)
+   Restrição Estrita: NENHUMA fonte inferior a 16px.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. Color Architecture (Kononenko Inspired Gallery System)
+     ------------------------------------------------------------------------ */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+  /* 60% — Superfície Dominante: Preto Basalto Mineral */
+  --bg-primary: #090A0C;
+  --bg-surface: #121418;
+  --bg-surface-hover: #191B21;
+
+  /* Seções Esculturais Claras (Travertino / Papel Arquitetônico) */
+  --bg-light: #F4F3EE;
+  --bg-light-surface: #FFFFFF;
+
+  /* 30% — Estrutural, Divisórias & Superfícies Secundárias */
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --border-light: rgba(0, 0, 0, 0.12);
+  --border-light-strong: rgba(0, 0, 0, 0.25);
+
+  --text-primary: #FFFFFF;             /* 100% Branco puro para contraste absoluto */
+  --text-secondary: #CCCCCC;           /* Cinza claro de alta legibilidade (WCAG AAA) */
+  --text-dim: #999999;                 /* Legendas e fichas técnicas */
+  --text-dark: #090A0C;                /* Preto puro sobre fundo travertino */
+  --text-dark-secondary: #333333;
+
+  /* 10% — Acento Arquitetônico (Vermilion / Laranja Tectônico Le Corbusier) */
+  --accent-signature: #E64A19;
+  --accent-signature-hover: #FF5722;
+  --accent-glow: rgba(230, 74, 25, 0.18);
+
+  /* ------------------------------------------------------------------------
+     2. Fibonacci Typographic Hierarchy (Base Mínima: 16px)
+     Sequência de Fibonacci: 16px -> 21px -> 34px -> 55px -> 89px
+     ------------------------------------------------------------------------ */
+  --font-base: 16px;                   /* Mínimo absoluto em todo o site */
+  --font-h3: 21px;                     /* Fibonacci: 21px */
+  --font-h2: 34px;                     /* Fibonacci: 34px */
+  --font-h1: 55px;                     /* Fibonacci: 55px */
+  --font-hero: clamp(34px, 4.2vw + 16px, 89px); /* Fibonacci Max: 89px */
+
+  /* Espaçamentos Arquitetônicos (Escala 8pt) */
+  --space-unit: 8px;
+  --section-pad-y: clamp(5rem, 8vw, 10rem);
+  --container-max: 1560px;
+  --container-pad-x: clamp(1.5rem, 5vw, 5.5rem);
+
+  /* Curvas e Tempos de Animação (60fps) */
+  --ease-quint: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --dur-fast: 0.2s;
+  --dur-mid: 0.4s;
+  --dur-slow: 0.75s;
+}
+
+/* --------------------------------------------------------------------------
+   Reset & Fundamentos
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: var(--font-base);
+  line-height: 1.65;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+img, picture, svg, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--dur-fast) ease, opacity var(--dur-fast) ease;
+}
+
+button {
+  font-family: 'Montserrat', sans-serif;
+  font-size: var(--font-base);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Acessibilidade: Skip link */
+.skip-link {
+  position: absolute;
+  top: -999px;
+  left: 1.5rem;
+  background: var(--accent-signature);
+  color: #FFFFFF;
+  padding: 1rem 1.5rem;
+  font-size: var(--font-base);
+  font-weight: 700;
+  z-index: 99999;
+  border-radius: 2px;
+}
+.skip-link:focus {
+  top: 1.5rem;
+  outline: 3px solid #FFFFFF;
+}
+
+/* Estados de foco limpos e nítidos */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+:focus-visible {
+  outline: 2px solid var(--accent-signature);
+  outline-offset: 4px;
+}
+
+/* Respeito obrigatório a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Layout Containers & Seções
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+}
+
+.section {
+  padding-block: var(--section-pad-y);
+  position: relative;
+}
+
+.section--light {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+.section--light .section-desc {
+  color: var(--text-dark-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Tipografia Baseada em Fibonacci (Mínimo: 16px)
+   -------------------------------------------------------------------------- */
+.hero-title {
+  font-size: var(--font-hero);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+  color: #FFFFFF;
+  max-width: 24ch;
+}
+
+.hero-title strong {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+  color: var(--accent-signature);
+  margin-bottom: 1.25rem;
+}
+.section-tag::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: var(--accent-signature);
+}
+
+.section-title {
+  font-size: clamp(26px, 3.5vw + 14px, var(--font-h1));
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: inherit;
+  overflow-wrap: break-word;
+}
+
+.manifesto-lead {
+  font-size: clamp(21px, 2.5vw + 14px, var(--font-h2));
+  line-height: 1.35;
+  color: var(--text-dark);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+}
+
+.section-desc {
+  font-size: var(--font-base);
+  color: var(--text-secondary);
+  max-width: 65ch;
+  line-height: 1.75;
+}
+
+/* Animação de Revelação de Texto (Inspirada no Kononenko) — Com folga para descendentes (p, g) */
+.mask-line {
+  overflow: hidden;
+  display: block;
+  padding-bottom: 0.28em;
+  margin-bottom: -0.25em;
+}
+.mask-reveal {
+  display: block;
+  transform: translateY(105%);
+  opacity: 0;
+  animation: revealUp var(--dur-slow) var(--ease-quint) forwards;
+}
+.mask-reveal--delay-1 { animation-delay: 0.1s; }
+.mask-reveal--delay-2 { animation-delay: 0.22s; }
+.mask-reveal--delay-3 { animation-delay: 0.35s; }
+
+@keyframes revealUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Header & Navegação (Tamanho Padronizado e Fixo, Sem Salto)
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding-block: 1.25rem;
+  background-color: rgba(9, 10, 12, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: background-color var(--dur-mid) var(--ease-out), border-color var(--dur-mid) var(--ease-out);
+}
+
+.site-header.scrolled {
+  background-color: rgba(9, 10, 12, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.logo__brand {
+  font-size: var(--font-h3);
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.logo__sub {
+  font-size: var(--font-base);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+
+.nav-links {
+  display: none;
+  list-style: none;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .nav-links {
+    display: flex;
+  }
+}
+
+.nav-link {
+  font-size: var(--font-base);
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  font-weight: 500;
+  position: relative;
+  padding-block: 0.5rem;
+  transition: color var(--dur-fast);
+}
+.nav-link:hover {
+  color: #FFFFFF;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-signature);
+  transition: width var(--dur-mid) var(--ease-quint);
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.btn-header {
+  display: none;
+  padding: 0.85rem 1.6rem;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  border: 1px solid var(--border-strong);
+  color: #FFFFFF;
+  border-radius: 2px;
+  transition: background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
+}
+.btn-header:hover {
+  background-color: var(--accent-signature);
+  border-color: var(--accent-signature);
+  color: #FFFFFF;
+}
+
+@media (min-width: 720px) {
+  .btn-header {
+    display: inline-flex;
+  }
+}
+
+.menu-toggle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border-radius: 2px;
+  cursor: pointer;
+  z-index: 1002;
+}
+
+@media (min-width: 960px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #FFFFFF;
+  transition: transform var(--dur-mid) var(--ease-quint), opacity var(--dur-fast);
+  transform-origin: center;
+}
+
+.menu-toggle.is-active span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+.menu-toggle.is-active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.is-active span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Gaveta Mobile Acessível */
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(9, 10, 12, 0.98);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  z-index: 1001;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 2.5rem;
+  opacity: 0;
+  transition: opacity var(--dur-mid) var(--ease-quint);
+}
+.mobile-nav.is-open {
+  display: flex;
+  opacity: 1;
+}
+
+.mobile-nav__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.mobile-nav__link {
+  font-size: var(--font-h2);
+  font-weight: 600;
+  color: #FFFFFF;
+  display: inline-block;
+  transition: color var(--dur-fast), transform var(--dur-mid) var(--ease-quint);
+}
+.mobile-nav__link:hover {
+  color: var(--accent-signature);
+  transform: translateX(12px);
+}
+
+/* --------------------------------------------------------------------------
+   Hero Section — Sem Degrades Artificiais, Fotografia Pura
+   -------------------------------------------------------------------------- */
+.hero {
+  min-height: 100vh;
+  padding-top: clamp(8rem, 15vh, 12rem);
+  padding-bottom: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.hero__content {
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.hero__meta-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.hero__badge {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  padding: 0.5rem 1.1rem;
+  background: rgba(230, 74, 25, 0.1);
+  border: 1px solid var(--accent-signature);
+  color: var(--accent-signature);
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.hero__location {
+  font-size: var(--font-base);
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  font-weight: 500;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: clamp(2.5rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  background-color: var(--accent-signature);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: var(--font-base);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 1.25rem 2.5rem;
+  border-radius: 2px;
+  min-height: 54px;
+  transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast);
+}
+.btn-primary:hover {
+  background-color: var(--accent-signature-hover);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  background: transparent;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: var(--font-base);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 1.25rem 2.25rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  min-height: 54px;
+  transition: border-color var(--dur-fast), background-color var(--dur-fast);
+}
+.btn-secondary:hover {
+  border-color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Imagem da Hero — Sem Nenhum Degrade Artificial */
+.hero__media {
+  position: relative;
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--border-subtle);
+}
+
+.hero__media-wrapper {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-height: 72vh;
+  width: 100%;
+}
+
+.hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  /* Imagem limpa, nítida e natural */
+  filter: contrast(1.04);
+}
+
+/* Barra de Especificações Flutuante (Inspirada em Storey e CARGO) */
+.hero__specs-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding: 2rem 2.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+}
+.spec-item__label {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-signature);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.spec-item__val {
+  font-size: var(--font-h3);
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: -0.02em;
+}
+
+/* --------------------------------------------------------------------------
+   Manifesto & Prática Construtiva (Inspirado em Kononenko e Storey)
+   -------------------------------------------------------------------------- */
+.manifesto-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(3rem, 6vw, 6rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .manifesto-grid {
+    grid-template-columns: 1.1fr 1.3fr;
+  }
+}
+
+.manifesto-lead {
+  font-size: var(--font-h2);
+  line-height: 1.3;
+  color: var(--text-dark);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.manifesto-body p {
+  font-size: var(--font-base);
+  color: var(--text-dark-secondary);
+  line-height: 1.85;
+  margin-bottom: 1.75rem;
+}
+
+.pillars-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+  margin-top: 4.5rem;
+  border-top: 1px solid var(--border-light-strong);
+  padding-top: 3.5rem;
+}
+
+.pillar-card__num {
+  font-size: var(--font-base);
+  color: var(--accent-signature);
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.pillar-card__title {
+  font-size: var(--font-h3);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--text-dark);
+}
+.pillar-card__text {
+  font-size: var(--font-base);
+  color: var(--text-dark-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Obras Selecionadas (Curated Works Gallery)
+   -------------------------------------------------------------------------- */
+.projects-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-block: 3rem 4rem;
+}
+
+.filter-btn {
+  padding: 0.85rem 1.75rem;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  background: transparent;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+.filter-btn:hover {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+.filter-btn.is-active {
+  background-color: var(--accent-signature);
+  color: #FFFFFF;
+  border-color: var(--accent-signature);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+@media (min-width: 800px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .project-card--featured {
+    grid-column: span 2;
+  }
+}
+
+.project-card {
+  position: relative;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--dur-mid) var(--ease-quint), border-color var(--dur-mid);
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent-signature);
+}
+
+.project-card__thumb {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background-color: #000;
+}
+.project-card--featured .project-card__thumb {
+  aspect-ratio: 21 / 10;
+}
+
+.project-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease-quint);
+}
+.project-card:hover .project-card__img {
+  transform: scale(1.035);
+}
+
+.project-card__badge {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  background: rgba(9, 10, 12, 0.92);
+  backdrop-filter: blur(10px);
+  padding: 0.5rem 1rem;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: var(--accent-signature);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+}
+
+.project-card__info {
+  padding: clamp(1.75rem, 3vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.project-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.project-card__title {
+  font-size: var(--font-h2);
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: -0.03em;
+}
+
+.project-card__year {
+  font-size: var(--font-base);
+  color: var(--text-dim);
+  font-weight: 600;
+}
+
+.project-card__desc {
+  font-size: var(--font-base);
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.project-card__specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-bottom: 2rem;
+}
+.spec-mini__label {
+  display: block;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-signature);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+.spec-mini__val {
+  font-size: var(--font-base);
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+.btn-project-detail {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: var(--accent-signature);
+  padding: 0.6rem 0;
+  border-bottom: 2px solid transparent;
+  transition: all var(--dur-fast);
+}
+.btn-project-detail:hover {
+  color: #FFFFFF;
+  border-bottom-color: var(--accent-signature);
+}
+.btn-project-detail svg {
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.btn-project-detail:hover svg {
+  transform: translateX(6px);
+}
+
+/* --------------------------------------------------------------------------
+   Modal Técnico Arquitetônico (<dialog closedby="any">)
+   -------------------------------------------------------------------------- */
+dialog.project-modal {
+  margin: auto;
+  max-width: 1040px;
+  width: 92vw;
+  background-color: var(--bg-surface);
+  color: #FFFFFF;
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  box-shadow: 0 45px 90px rgba(0, 0, 0, 0.9);
+  padding: 0;
+  overflow: hidden;
+}
+
+dialog::backdrop {
+  background-color: rgba(9, 10, 12, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 2.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-header__title {
+  font-size: var(--font-h2);
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.modal-header__cat {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent-signature);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.btn-close-modal {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  color: var(--text-secondary);
+  font-size: 1.75rem;
+  transition: background-color var(--dur-fast), color var(--dur-fast);
+}
+.btn-close-modal:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+
+.modal-body {
+  padding: 2.5rem;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.modal-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+@media (min-width: 640px) {
+  .modal-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.modal-gallery img {
+  border-radius: 2px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+}
+
+.modal-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+.modal-specs-table th, .modal-specs-table td {
+  padding: 1.1rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--font-base);
+}
+.modal-specs-table th {
+  color: var(--accent-signature);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  width: 32%;
+}
+.modal-specs-table td {
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------
+   Expertise & Prática (Bento Grid)
+   -------------------------------------------------------------------------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+@media (min-width: 640px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.service-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  padding: 3rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  transition: transform var(--dur-mid) var(--ease-quint), border-color var(--dur-mid);
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-signature);
+}
+
+.service-card__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--accent-signature);
+  margin-bottom: 2.5rem;
+}
+
+.service-card__title {
+  font-size: var(--font-h3);
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+}
+
+.service-card__desc {
+  font-size: var(--font-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Diálogo, Inquéritos & WhatsApp
+   -------------------------------------------------------------------------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(3rem, 7vw, 7rem);
+}
+
+@media (min-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1.25fr;
+  }
+}
+
+.contact-info__items {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  margin-block: 3rem;
+}
+
+.contact-item__label {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent-signature);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.contact-item__val {
+  font-size: var(--font-h3);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.whatsapp-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem 2.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  margin-top: 1.5rem;
+}
+.whatsapp-card__title {
+  font-size: var(--font-h3);
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 0.35rem;
+}
+.whatsapp-card__sub {
+  font-size: var(--font-base);
+  color: var(--text-secondary);
+}
+.btn-whatsapp-direct {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--accent-signature);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: var(--font-base);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 1.1rem 1.8rem;
+  border-radius: 2px;
+  min-height: 48px;
+  transition: background-color var(--dur-fast), transform var(--dur-fast);
+}
+.btn-whatsapp-direct:hover {
+  background-color: var(--accent-signature-hover);
+  transform: translateY(-2px);
+}
+
+/* Formulário com Contraste Rigoroso */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: clamp(2rem, 4vw, 4rem);
+  border-radius: 2px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.form-label {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.form-input, .form-textarea, .form-select {
+  width: 100%;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  padding: 1.15rem 1.5rem;
+  font-size: var(--font-base);
+  color: #FFFFFF;
+  font-family: inherit;
+  transition: border-color var(--dur-fast);
+}
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+  border-color: var(--accent-signature);
+}
+
+.form-feedback {
+  display: none;
+  padding: 1.25rem 1.5rem;
+  border-radius: 2px;
+  font-size: var(--font-base);
+  font-weight: 600;
+}
+.form-feedback.is-success {
+  display: block;
+  background: rgba(230, 74, 25, 0.15);
+  color: #FFFFFF;
+  border: 1px solid var(--accent-signature);
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding-block: 5rem 3rem;
+  background-color: var(--bg-primary);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.5rem;
+  padding-bottom: 3.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 3rem;
+  font-size: var(--font-base);
+  color: var(--text-dim);
+}
+
+
+/* --------------------------------------------------------------------------
+   Botão Flutuante de WhatsApp com Ícone Oficial Bootstrap Icons
+   -------------------------------------------------------------------------- */
+.whatsapp-fab {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: #25D366;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  z-index: 9999;
+  transition: transform var(--dur-fast) var(--ease-out), filter var(--dur-fast), box-shadow 0.3s ease;
+  animation: fabPulse 4s infinite ease-in-out;
+}
+.whatsapp-fab:hover {
+  transform: scale(1.08) translateY(-3px);
+  filter: brightness(1.08);
+  box-shadow: 0 16px 36px rgba(37, 211, 102, 0.6);
+}
+.whatsapp-fab svg {
+  width: 28px;
+  height: 28px;
+  fill: #FFFFFF;
+}
+
+@keyframes fabPulse {
+  0%, 100% {
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+  }
+  50% {
+    box-shadow: 0 14px 35px rgba(37, 211, 102, 0.6);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Slider de Alto Impacto (3 Projetos em Tela Cheia)
+   -------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------
+   Hero Split Vertical (Texto Fixo ao Lado + Imagens Descendo — Sem Texto Sobre a Foto)
+   -------------------------------------------------------------------------- */
+.hero-split {
+  position: relative;
+  width: 100%;
+  background-color: var(--bg-base);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-split__layout {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .hero-split__layout {
+    display: grid;
+    grid-template-columns: minmax(360px, 440px) 1fr;
+    align-items: start;
+  }
+}
+
+.hero-split__sidebar {
+  padding: 3rem 2rem 2.5rem;
+  background-color: var(--bg-base);
+  z-index: 10;
+}
+
+@media (min-width: 992px) {
+  .hero-split__sidebar {
+    position: sticky;
+    top: 80px;
+    height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3.5rem clamp(2rem, 3.5vw, 4rem);
+    border-right: 1px solid var(--border-subtle);
+  }
+}
+
+.hero-split__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.hero-split__tag {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent-signature);
+  font-weight: 700;
+}
+
+.hero-split__counter {
+  font-size: var(--font-base);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #FFFFFF;
+}
+
+.hero-split__title {
+  font-size: clamp(28px, 3.5vw, var(--font-h1));
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+  margin-bottom: 1.75rem;
+  transition: opacity 0.3s ease;
+}
+
+.hero-split__specs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 2rem;
+  transition: opacity 0.3s ease;
+}
+
+.hero-split__spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.hero-split__spec-label {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-signature);
+  font-weight: 600;
+}
+
+.hero-split__spec-val {
+  font-size: var(--font-h3);
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.hero-split__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-split__cue {
+  display: none;
+  font-size: var(--font-base);
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 992px) {
+  .hero-split__cue {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+}
+
+.hero-split__stream {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.hero-split__item {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 460px;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+}
+
+@media (min-width: 992px) {
+  .hero-split__item {
+    height: calc(100vh - 80px);
+    min-height: 650px;
+  }
+}
+
+.hero-split__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.04) brightness(0.98);
+  transition: transform 1.2s var(--ease-quint);
+}
+
+.hero-split__item:hover .hero-split__img {
+  transform: scale(1.02);
+}
+
+/* --------------------------------------------------------------------------
+   Monografia do Projeto — Split Sticky Monograph (projeto-valle.html)
+   -------------------------------------------------------------------------- */
+.monograph-page {
+  background-color: var(--bg-base);
+  min-height: 100vh;
+}
+
+.monograph-container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .monograph-container {
+    display: grid;
+    grid-template-columns: minmax(360px, 440px) 1fr;
+    align-items: start;
+  }
+}
+
+.monograph-sidebar {
+  padding: 3rem 2rem 2.5rem;
+  background-color: var(--bg-base);
+  z-index: 10;
+}
+
+@media (min-width: 992px) {
+  .monograph-sidebar {
+    position: sticky;
+    top: 80px;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
+    padding: 3.5rem clamp(2rem, 3.5vw, 4rem);
+    border-right: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+
+.monograph-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--font-base);
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  transition: color var(--dur-fast);
+}
+.monograph-back-link:hover {
+  color: var(--accent-signature);
+}
+
+.monograph-badge {
+  display: inline-block;
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent-signature);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.monograph-title {
+  font-size: clamp(28px, 3.5vw, var(--font-h1));
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 2rem;
+}
+
+.monograph-specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 2rem;
+}
+
+.monograph-spec-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.monograph-spec-label {
+  font-size: var(--font-base);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-signature);
+  font-weight: 600;
+}
+
+.monograph-spec-value {
+  font-size: var(--font-h3);
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.monograph-paragraph {
+  font-size: var(--font-base);
+  line-height: 1.85;
+  color: var(--text-secondary);
+  margin-bottom: 2.5rem;
+}
+
+.monograph-stream {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.monograph-plate {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  background-color: var(--bg-surface);
+  border-bottom: 2px solid var(--bg-base);
+}
+
+.monograph-plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  filter: contrast(1.04) brightness(0.98);
+}
+
+.monograph-plate-footer {
+  padding: 4rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   KONONENKO TEMPLATE ARCHITECTURE (Project & Home Pages)
+   Referência Estrita: https://kononenkogroup.com/work/millenium-park/
+   e https://kononenkogroup.com/
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Header Kononenko Style
+   -------------------------------------------------------------------------- */
+.knko-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  color: #000000;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.knko-header.theme-dark {
+  background-color: rgba(9, 10, 12, 0.94);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+
+.knko-header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+}
+
+.knko-header__logo {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: inherit;
+}
+
+.knko-header__nav {
+  display: none;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+@media (min-width: 860px) {
+  .knko-header__nav {
+    display: flex;
+  }
+}
+
+.knko-header__link {
+  font-size: 16px;
+  font-weight: 500;
+  color: inherit;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+.knko-header__link:hover {
+  opacity: 1;
+  color: var(--accent-signature);
+}
+
+/* --------------------------------------------------------------------------
+   Project Page Hero (Kononenko Millenium Park Hero)
+   -------------------------------------------------------------------------- */
+.knko-project-page {
+  background-color: #FFFFFF;
+  color: #000000;
+  min-height: 100vh;
+}
+
+.knko-project-hero {
+  position: relative;
+  width: 100%;
+  padding-top: 84px;
+  padding-inline: clamp(1rem, 3.5vw, 3.5rem);
+  margin-bottom: clamp(3rem, 6vw, 6rem);
+}
+
+.knko-project-hero__frame {
+  position: relative;
+  width: 100%;
+  height: clamp(520px, 78vh, 880px);
+  border-radius: 2px;
+  overflow: hidden;
+  background-color: #121418;
+}
+
+.knko-project-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.03) brightness(0.96);
+}
+
+.knko-project-hero__bar {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: clamp(1.75rem, 4.5vw, 4rem);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.35) 60%, transparent 100%);
+  color: #FFFFFF;
+  gap: 1.5rem;
+  z-index: 2;
+}
+
+.knko-project-hero__title {
+  font-family: var(--font-sans);
+  font-size: clamp(34px, 4.8vw, 68px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.knko-project-hero__metric {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.knko-project-hero__num {
+  font-family: var(--font-serif);
+  font-size: clamp(72px, 10vw, 140px);
+  font-weight: 300;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+}
+
+.knko-project-hero__unit {
+  font-family: var(--font-sans);
+  font-size: clamp(18px, 2vw, 26px);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* --------------------------------------------------------------------------
+   Project Metadata & Concept Row (Kononenko .aie Layout)
+   -------------------------------------------------------------------------- */
+.knko-project-meta-section {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 6rem);
+}
+
+@media (min-width: 960px) {
+  .knko-meta-grid {
+    grid-template-columns: minmax(280px, 360px) 1fr;
+    align-items: start;
+  }
+}
+
+.knko-meta-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  padding-top: 1.75rem;
+}
+
+.knko-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.knko-meta-label {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #777777;
+}
+
+.knko-meta-val {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.knko-concept-col {
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  padding-top: 1.75rem;
+}
+
+.knko-concept-lead {
+  font-family: var(--font-sans);
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin-bottom: 1.75rem;
+}
+
+.knko-concept-body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.85;
+  color: #333333;
+}
+
+/* --------------------------------------------------------------------------
+   Design Plans / Architectural Blueprints (Kononenko Section 3)
+   -------------------------------------------------------------------------- */
+.knko-plans-section {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-plans-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.5rem;
+  gap: 1.5rem;
+}
+
+.knko-plans-title {
+  font-family: var(--font-sans);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.knko-plans-tabs {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.knko-plan-btn {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+  color: #444444;
+  transition: all 0.2s ease;
+  background-color: transparent;
+}
+.knko-plan-btn.is-active, .knko-plan-btn:hover {
+  background-color: #000000;
+  border-color: #000000;
+  color: #FFFFFF;
+}
+
+.knko-plans-viewer {
+  background-color: #FAFAF9;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+  padding: clamp(2rem, 4vw, 4rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 480px;
+}
+
+.knko-plans-svg {
+  width: 100%;
+  max-width: 950px;
+  height: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Photography Masonry Gallery (Kononenko Alternating Layout)
+   -------------------------------------------------------------------------- */
+.knko-gallery-section {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-plate {
+  margin-bottom: clamp(2.5rem, 5vw, 5rem);
+  border-radius: 2px;
+  overflow: hidden;
+  background-color: #F4F3EE;
+}
+
+.knko-plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  filter: contrast(1.03) brightness(0.98);
+}
+
+.knko-plate-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  margin-bottom: clamp(2.5rem, 5vw, 5rem);
+}
+
+@media (min-width: 768px) {
+  .knko-plate-pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sculptural Composition Editorial Section (Kononenko .tid)
+   -------------------------------------------------------------------------- */
+.knko-composition-section {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.knko-composition-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+@media (min-width: 960px) {
+  .knko-composition-grid {
+    grid-template-columns: minmax(280px, 360px) 1fr;
+  }
+}
+
+.knko-composition-title {
+  font-family: var(--font-sans);
+  font-size: 21px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000000;
+}
+
+.knko-composition-body p {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.85;
+  color: #333333;
+  margin-bottom: 1.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   Next Work Banner (Kononenko .kma)
+   -------------------------------------------------------------------------- */
+.knko-next-section {
+  width: 100%;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding: clamp(2.5rem, 4vw, 4rem) 0;
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-next-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  color: #000000;
+  transition: color 0.2s ease;
+}
+.knko-next-link:hover {
+  color: var(--accent-signature);
+}
+
+.knko-next-label {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  color: #777777;
+}
+
+.knko-next-title {
+  font-family: var(--font-sans);
+  font-size: clamp(24px, 3vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* --------------------------------------------------------------------------
+   Monumental Footer (Kononenko Signature Style)
+   -------------------------------------------------------------------------- */
+.knko-footer {
+  width: 100%;
+  background-color: #090A0C;
+  color: #FFFFFF;
+  padding: clamp(4rem, 8vw, 7rem) 0 clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.knko-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: clamp(2rem, 4vw, 4rem);
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-footer-col h4 {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-signature);
+  margin-bottom: 1.5rem;
+}
+
+.knko-footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.knko-footer-col a {
+  font-size: 16px;
+  color: #CCCCCC;
+  transition: color 0.2s ease;
+}
+.knko-footer-col a:hover {
+  color: #FFFFFF;
+}
+
+.knko-footer-col p {
+  font-size: 16px;
+  color: #AAAAAA;
+  line-height: 1.6;
+}
+
+.knko-footer-logo-wrap {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: clamp(2rem, 4vw, 4rem);
+  display: flex;
+  justify-content: center;
+}
+
+.knko-monumental-logo {
+  font-family: var(--font-sans);
+  font-size: clamp(80px, 18.5vw, 280px);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 0.75;
+  color: #FFFFFF;
+  text-align: center;
+  user-select: none;
+}
+
+.knko-footer-bottom-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 16px;
+  color: #777777;
+}
+
+/* --------------------------------------------------------------------------
+   Kononenko Home Page Components
+   -------------------------------------------------------------------------- */
+.knko-home-page {
+  background-color: #FFFFFF;
+  color: #000000;
+  min-height: 100vh;
+}
+
+.knko-home-hero {
+  position: relative;
+  width: 100%;
+  padding-top: 84px;
+  padding-inline: clamp(1rem, 3.5vw, 3.5rem);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-home-hero__frame {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  width: 100%;
+  height: clamp(520px, 82vh, 900px);
+  border-radius: 2px;
+  overflow: hidden;
+  background-color: #121418;
+  cursor: pointer;
+  outline: none;
+}
+
+.knko-home-hero__frame:focus-visible {
+  outline: 3px solid var(--accent-signature);
+  outline-offset: 4px;
+}
+
+.knko-home-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.04) brightness(0.96);
+  transition: transform 0.8s var(--ease-quint);
+}
+
+.knko-home-hero__frame:hover .knko-home-hero__img {
+  transform: scale(1.03);
+}
+
+.knko-home-hero__bar {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(2rem, 5vw, 4.5rem);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.4) 60%, transparent 100%);
+  color: #FFFFFF;
+  z-index: 2;
+  flex-wrap: wrap;
+}
+
+.knko-home-hero__info {
+  max-width: 800px;
+}
+
+.knko-home-hero__tag {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 0.65rem;
+  background-color: var(--accent-signature);
+  padding: 0.35rem 0.9rem;
+  border-radius: 2px;
+}
+
+.knko-home-hero__title {
+  font-family: var(--font-sans);
+  font-size: clamp(34px, 5.5vw, 76px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #FFFFFF;
+  margin-bottom: 0.75rem;
+}
+
+.knko-home-hero__sub {
+  font-family: var(--font-sans);
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.knko-home-hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.85rem 1.6rem;
+  border-radius: 2px;
+  transition: all 0.35s var(--ease-quint);
+  white-space: nowrap;
+}
+
+.knko-home-hero__frame:hover .knko-home-hero__cta {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+.knko-home-hero__cta .knko-hero-arrow {
+  display: inline-block;
+  transition: transform 0.35s var(--ease-quint);
+  font-size: 20px;
+}
+
+.knko-home-hero__frame:hover .knko-hero-arrow {
+  transform: translateX(6px);
+}
+
+/* Home Overview & Metrics */
+.knko-home-overview {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.knko-home-overview__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 5.5rem);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  padding-top: clamp(2.5rem, 4vw, 4rem);
+}
+
+@media (min-width: 960px) {
+  .knko-home-overview__grid {
+    grid-template-columns: minmax(280px, 360px) 1fr;
+  }
+}
+
+.knko-home-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.knko-stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.knko-stat-num {
+  font-family: var(--font-serif);
+  font-size: clamp(44px, 5vw, 68px);
+  font-weight: 400;
+  line-height: 1;
+  color: #000000;
+  margin-bottom: 0.4rem;
+}
+
+.knko-stat-label {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #777777;
+}
+
+.knko-home-overview__text h2 {
+  font-family: var(--font-sans);
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin-bottom: 1.75rem;
+}
+
+.knko-home-overview__text p {
+  font-size: 18px;
+  line-height: 1.85;
+  color: #333333;
+}
+
+/* Home Selected Projects (Kononenko .lxo Layout) */
+.knko-home-projects {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(5rem, 9vw, 9rem);
+}
+
+.knko-home-projects__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding-bottom: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.knko-home-projects__title {
+  font-family: var(--font-sans);
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+.knko-home-projects__count {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #777777;
+}
+
+.knko-projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3.5rem, 6vw, 6rem);
+}
+
+.knko-project-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+.knko-project-card__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 70vh;
+  border-radius: 2px;
+  overflow: hidden;
+  background-color: #F4F3EE;
+  margin-bottom: 1.5rem;
+}
+
+.knko-project-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s var(--ease-quint);
+  filter: contrast(1.03) brightness(0.98);
+}
+
+.knko-project-card:hover .knko-project-card__img {
+  transform: scale(1.02);
+}
+
+.knko-project-card__info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 1.25rem;
+}
+
+.knko-project-card__title {
+  font-family: var(--font-sans);
+  font-size: clamp(22px, 2.8vw, 36px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin: 0;
+}
+
+.knko-project-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.knko-project-card__area {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.5vw, 36px);
+  font-weight: 400;
+  color: #000000;
+}
+
+.knko-project-card__cta {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-signature);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Home Strategy / Process (Kononenko .pvg) */
+.knko-home-strategy {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(5rem, 9vw, 9rem);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.knko-strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(2rem, 4vw, 4rem);
+  margin-top: 3.5rem;
+}
+
+.knko-strategy-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.knko-strategy-num {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4vw, 54px);
+  font-weight: 400;
+  color: var(--accent-signature);
+  margin-bottom: 0.75rem;
+}
+
+.knko-strategy-title {
+  font-family: var(--font-sans);
+  font-size: 21px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.knko-strategy-desc {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #555555;
+}
+
+/* Home Press & Recognition */
+.knko-home-press {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(5rem, 9vw, 9rem);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.knko-press-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  margin-top: 3rem;
+}
+
+.knko-press-logo-text {
+  font-family: var(--font-sans);
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #000000;
+  opacity: 0.85;
+}
+
+/* Home Contact Form */
+.knko-home-contact {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+  margin-bottom: clamp(5rem, 9vw, 9rem);
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  padding-top: clamp(3rem, 5vw, 5rem);
+}
+
+.knko-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 6rem);
+}
+
+@media (min-width: 960px) {
+  .knko-contact-grid {
+    grid-template-columns: minmax(280px, 420px) 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Animações Suaves Kononenko Style (60fps & prefers-reduced-motion)
+   -------------------------------------------------------------------------- */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.85s var(--ease-quint), transform 0.85s var(--ease-quint);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.12s; }
+.reveal-delay-2 { transition-delay: 0.24s; }
+.reveal-delay-3 { transition-delay: 0.36s; }
+
+/* Kononenko Mask Line Reveal */
+.knko-mask-line {
+  overflow: hidden;
+  display: block;
+  padding-bottom: 0.18em;
+  margin-bottom: -0.15em;
+}
+
+.knko-mask-inner {
+  display: block;
+  transform: translateY(105%);
+  opacity: 0;
+  transition: transform 0.9s var(--ease-quint), opacity 0.9s ease;
+  will-change: transform, opacity;
+}
+
+.is-revealed .knko-mask-inner,
+.knko-mask-inner.is-revealed {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Hero Frame Entry Scale */
+.knko-project-hero__frame,
+.knko-home-hero__frame {
+  animation: heroFrameEntry 1.4s var(--ease-quint) forwards;
+}
+
+@keyframes heroFrameEntry {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Hero Title and Metric Entry */
+.knko-project-hero__title,
+.knko-home-hero__title {
+  animation: heroTextReveal 1.2s var(--ease-quint) 0.25s forwards;
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.knko-project-hero__metric,
+.knko-home-hero__sub {
+  animation: heroTextReveal 1.2s var(--ease-quint) 0.4s forwards;
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+@keyframes heroTextReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Microinteração elegante no hover dos cards */
+.knko-project-card__cta span[aria-hidden="true"] {
+  display: inline-block;
+  transition: transform 0.35s var(--ease-quint);
+}
+
+.knko-project-card:hover .knko-project-card__cta span[aria-hidden="true"] {
+  transform: translateX(8px);
+}
+
+.knko-next-link:hover div[style*="font-size: 32px"] {
+  transform: translateX(8px);
+}
+.knko-next-link div[style*="font-size: 32px"] {
+  transition: transform 0.35s var(--ease-quint);
+}
+
+/* Redução de movimento para acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll,
+  .knko-mask-inner,
+  .knko-project-hero__frame,
+  .knko-home-hero__frame,
+  .knko-project-hero__title,
+  .knko-home-hero__title,
+  .knko-project-hero__metric,
+  .knko-home-hero__sub,
+  .whatsapp-fab {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

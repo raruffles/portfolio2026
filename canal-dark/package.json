@@ -1,0 +1,12 @@
+{
+  "name": "canal-dark-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pipeline automatizado de producao de videos para canal dark com Gemini, Antigravity e HyperFrames",
+  "scripts": {
+    "preview": "npx hyperframes preview",
+    "render": "npx hyperframes render",
+    "skills:hyperframes": "npx skills add heygen-com/hyperframes",
+    "skills:hypit": "npx skills add hypit-ai/hypit"
+  }
+}

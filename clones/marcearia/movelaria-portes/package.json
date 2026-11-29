@@ -1,0 +1,9 @@
+{
+  "name": "movelaria-portes-previa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./referencia/static-server.cjs 3004",
+    "start": "node ./referencia/static-server.cjs 3004"
+  }
+}

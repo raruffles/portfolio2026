@@ -1,0 +1,50 @@
+# OBSERVAÇÃO INTERNA: SITES E PRÉVIAS DE CLIENTES MANTIDOS LOCALMENTE
+Data: 20/10/2026
+Domínio Oficial: raphaelolima.com.br
+
+Este repositório no ambiente de produção (raphaelolima.com.br) destina-se exclusivamente
+ao portfólio oficial de Raphael Lima, contendo apenas os 3 cases selecionados:
+  1. Mais Solidário (UX/UI Educação) -> mais-solidario.html
+  2. Guuh SC - A Carta (Branding & Direção de Arte) -> guuh-sc.html
+  3. O Que Me Tira O Sono (Sistema Editorial & CMS Headless) -> blog-admin.html
+
+======================================================================
+SITES E PRÉVIAS MANTIDOS EXCLUSIVAMENTE NO AMBIENTE LOCAL:
+======================================================================
+Os projetos abaixo são protótipos comerciais, prévias de clientes ou fontes
+externas mantidos na máquina local para demonstração/prospecção, e estão
+configurados no .gitignore para JAMAIS serem versionados ou subidos ao GitHub/deploy do portfólio:
+
+1. previa/ (previa/eletrikseg/..., previa/santos/..., previa/bella-flora/...)
+   - Landing page comercial e template de alta conversão para serviços elétricos (EletrikSeg Taubaté e Santos Eletricista).
+   - Landing page comercial de alta conversão para farmácia de manipulação (Bella Flora Manipulação / Drogaria Nova Esperança SJC EIRELI - ME).
+   - Local: pasta local previa/.
+
+2. kronos-arquitetura (arquitetura.html, arquitetura.css, arquitetura.js, projeto-*.html)
+   - Conceito autoral de estúdio de arquitetura contemporânea (Kronos Architectural Bureau).
+   - Páginas: arquitetura.html, projeto-valle.html, projeto-monolito.html, projeto-horizonte.html, projeto-corporativo.html.
+
+3. janousek-photos/
+   - Projeto/showcase fotográfico com estética Apple Pro Cupertino.
+   - Local: pasta local janousek-photos/.
+
+4. xandy-alves-artes/
+   - Aplicação e vitrine de artes e identidades visuais de Xandy Alves.
+   - Local: pasta local xandy-alves-artes/.
+
+5. guuhsc-source/
+   - Repositório e código-fonte autônomo da aplicação Guuh SC.
+   - Local: pasta local guuhsc-source/.
+
+6. Listas de prospecção e tabulação:
+   - links_eletricistas.txt
+   - tabulacao_13_validados.txt
+   - tabulacao_eletricistas_13_10_2026_50.txt
+
+======================================================================
+DIRETRIZES DE SEGURANÇA E CHAVES DE API:
+======================================================================
+- Nenhuma API Key, token, credencial, arquivo .env ou segredo de cliente deve
+  ser versionado no Git ou subido para o repositório público.
+- O arquivo .gitignore protege ativamente contra o envio de arquivos de ambiente
+  (.env, .env.*), chaves (*.key, *.pem), credenciais e todas as pastas de prévias locais.

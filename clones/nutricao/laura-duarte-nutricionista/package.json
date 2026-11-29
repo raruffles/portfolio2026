@@ -1,0 +1,10 @@
+{
+  "name": "laura-duarte-nutricionista-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clone local e independente do site Laura Duarte Nutricionista",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3003 -c-1",
+    "start": "npx -y http-server . -p 3003 -c-1"
+  }
+}
