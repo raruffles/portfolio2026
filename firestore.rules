@@ -1,0 +1,117 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null
+        && request.auth.token.firebase.sign_in_provider == 'google.com'
+        && request.auth.token.email_verified == true
+        && request.auth.token.email is string;
+    }
+
+    function professor() {
+      return signedIn() && request.auth.token.email == 'raphaeldeoliveiralima@gmail.com';
+    }
+
+    function fixedClass(id) {
+      return id in ['sab-08', 'sab-10', 'sab-13', 'sab-15'];
+    }
+
+    function ownEmail(email) {
+      return signedIn() && request.auth.token.email.lower() == email;
+    }
+
+    function validName(name) {
+      return name is string && name.size() >= 3 && name.size() <= 120
+        && name.matches('.*[^ ].*');
+    }
+
+    function membershipPath() {
+      return /databases/$(database)/documents/memberships/$(request.auth.token.email.lower());
+    }
+
+    function classPath(id) {
+      return /databases/$(database)/documents/classes/$(id);
+    }
+
+    function validMembership(data, email) {
+      return data.keys().hasAll(['name', 'email', 'classId'])
+        && data.keys().hasOnly(['name', 'email', 'classId'])
+        && data.email == email && fixedClass(data.classId);
+    }
+
+    function memberOf(id) {
+      return signedIn() && exists(membershipPath())
+        && get(membershipPath()).data.get('classId', '') == id;
+    }
+
+    function validRelease(release) {
+      return release is map
+        && release.keys().hasAll(['mode', 'at']) && release.keys().hasOnly(['mode', 'at'])
+        && release.mode in ['open', 'closed', 'scheduled'] && release.at is int
+        && (release.mode == 'scheduled' ? release.at > 0 : release.at == 0);
+    }
+
+    function validClass(data) {
+      return data.keys().hasOnly(['illustrator', 'photoshop'])
+        && (!('illustrator' in data) || validRelease(data.illustrator))
+        && (!('photoshop' in data) || validRelease(data.photoshop));
+    }
+
+    function available(id, course) {
+      let fallback = {'mode': course == 'illustrator' ? 'open' : 'closed', 'at': 0};
+      let release = exists(classPath(id)) ? get(classPath(id)).data.get(course, fallback) : fallback;
+      return release.mode == 'open'
+        || (release.mode == 'scheduled' && release.at <= request.time.toMillis());
+    }
+
+    function canStudy(course) {
+      let member = exists(membershipPath()) ? get(membershipPath()).data : {};
+      let id = member.get('classId', '');
+      return professor() || (fixedClass(id) && validName(member.get('name', '')) && available(id, course));
+    }
+
+    match /memberships/{email} {
+      allow get: if ownEmail(email) || professor();
+      allow list: if professor();
+      allow create: if validMembership(request.resource.data, email)
+        && (professor() && request.resource.data.name == ''
+          || (ownEmail(email) || professor()) && validName(request.resource.data.name));
+      allow update: if validMembership(request.resource.data, email)
+        && (professor() && (request.resource.data.name == '' || validName(request.resource.data.name))
+          || ownEmail(email) && validName(request.resource.data.name)
+            && (!fixedClass(resource.data.get('classId', ''))
+              || (!validName(resource.data.get('name', ''))
+                && request.resource.data.classId == resource.data.classId)));
+      allow delete: if professor();
+    }
+
+    match /classes/{id} {
+      allow get: if fixedClass(id) && (professor() || memberOf(id));
+      allow create, update: if professor() && fixedClass(id) && validClass(request.resource.data);
+    }
+
+    match /students/{uid}/{history}/{attemptId} {
+      function owner() {
+        return signedIn() && request.auth.uid == uid && history in ['attempts', 'photoshopAttempts'];
+      }
+
+      function valid() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['id','version','answers','order','index','status','createdAt','updatedAt','finishedAt'])
+          && d.keys().hasAll(['id','version','answers','order','index','status','createdAt','updatedAt','finishedAt'])
+          && d.id == attemptId && d.version == 1
+          && d.answers is list && d.answers.size() == 15
+          && d.order is list && d.order.size() == 15
+          && d.index is int && d.index >= 0 && d.index < 15
+          && d.status in ['draft','finished']
+          && d.createdAt is int && d.updatedAt is int
+          && (d.status == 'draft' ? d.finishedAt == null : d.finishedAt is int);
+      }
+
+      allow read, delete: if owner();
+      allow create: if owner() && canStudy(history == 'attempts' ? 'illustrator' : 'photoshop') && valid();
+      allow update: if owner() && canStudy(history == 'attempts' ? 'illustrator' : 'photoshop')
+        && valid() && (resource.data.status == 'draft' || request.resource.data == resource.data);
+    }
+  }
+}
