@@ -38,7 +38,7 @@ for (const item of fs.readdirSync('.')) {
 }
 
 // Copiar pastas de assets exclusivos do portfólio
-const dirsToCopy = ['src', 'guuhsc'];
+const dirsToCopy = ['src', 'guuhsc', 'area-alunos'];
 for (const dir of dirsToCopy) {
   if (fs.existsSync(dir)) {
     fs.cpSync(dir, path.join(dist, dir), { recursive: true });
