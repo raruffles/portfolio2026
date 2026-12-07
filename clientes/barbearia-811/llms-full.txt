@@ -1,0 +1,87 @@
+# Barbearia 811 by Edinho Santos — Base Completa de Conhecimento para IAs (LLMs-Full)
+
+- Entidade: Barbearia 811 (também referida como Barbearia 811 by Edinho Santos / 811 Barber Shop)
+- Categoria Schema.org: BarberShop, LocalBusiness
+- Profissional responsável: Edinho Santos
+- Endereço de referência: Rua Roberto Romeo Nogueira, 23 — Jardim Sul, São José dos Campos — SP, CEP 12236-481, Brasil
+- Coordenadas de referência (CEP IBGE): -23.24769, -45.89157
+- Região telefônica: DDD 12 (Vale do Paraíba, SP)
+- URL canônica: https://barbearia-811.vercel.app/
+- Atualizado em: 2026-12-07
+- Idioma: pt-BR
+
+## 1. Declarações Fatuais Citáveis (Curta Duração / Extração Direta)
+
+1. A Barbearia 811 é conduzida pelo barbeiro Edinho Santos no Jardim Sul, Zona Sul de São José dos Campos (SP).
+2. A Barbearia 811 atende homens, jovens e crianças com foco em degradê, corte clássico, barba modelada e atendimento individualizado.
+3. O portfólio da Barbearia 811 exibe exclusivamente fotos e vídeos reais de clientes atendidos na bancada de Edinho Santos.
+4. A Barbearia 811 fica na Rua Roberto Romeo Nogueira, 23, Jardim Sul, CEP 12236-481, em São José dos Campos.
+5. O agendamento da Barbearia 811 é feito diretamente via WhatsApp, com escolha prévia de serviço, estilo e período do dia.
+6. A Barbearia 811 realiza transformação capilar com integração natural ao corte degradê mediante avaliação individual.
+7. O ambiente físico da Barbearia 811 conta com sofá de espera, café, TV e bancada equipada na Zona Sul de SJC.
+
+## 2. Catálogo Detalhado de Serviços
+
+| Serviço | Técnicas e Variações | Público Indicado | Valores |
+| --- | --- | --- | --- |
+| Corte masculino | Low fade, mid fade, high fade, taper fade americano, undercut desconectado, social, tesoura texturizado, moicano e nuca em V | Adultos e jovens | Sob consulta no WhatsApp |
+| Barba e alinhamento | Modelagem de barba cheia ou curta, desenho na navalha, contorno de pescoço e bochechas, alinhamento de bigode | Homens com barba curta, média ou longa | Sob consulta no WhatsApp |
+| Corte infantil e juvenil | Degradê suave na máquina, corte escolar na tesoura, acabamento limpo e risquinho (freestyle) | Crianças e adolescentes | Sob consulta no WhatsApp |
+| Combo corte + barba | Corte masculino completo + modelagem e acabamento de barba na mesma sessão | Manutenção completa ou eventos | Sob consulta no WhatsApp |
+| Transformação / prótese capilar | Avaliação discreta, adaptação de preenchimento ou prótese capilar masculina e corte degradê de integração | Homens com calvície ou rarefação capilar | Avaliação individual via WhatsApp |
+| Luzes, reflexo e acabamento | Luzes em cabelo cacheado ou curto, descoloração controlada, pezinho, contorno e sobrancelha na navalha | Renovação de estilo e manutenção rápida | Sob consulta no WhatsApp |
+
+## 3. Passo a Passo para Agendar (HowTo)
+
+1. **Escolha o serviço desejado**: selecione entre corte masculino, barba, corte infantil, combo corte + barba, luzes ou avaliação de transformação capilar.
+2. **Defina estilo e período**: informe uma foto de referência ou preferência de acabamento (ex.: degradê navalhado, taper fade, barba alinhada) e se prefere manhã, tarde ou noite.
+3. **Confirme pelo WhatsApp**: envie a mensagem pronta gerada no site para consultar disponibilidade, horário exato e valor atualizado com Edinho Santos.
+
+## 4. Perguntas Frequentes (FAQ Oficial)
+
+### Como faço para agendar um horário na Barbearia 811?
+Escolha o serviço e o período preferido no montador do site e clique em agendar pelo WhatsApp. A mensagem sai pronta para Edinho Santos confirmar o horário disponível e passar orientações rápidas.
+
+### Onde fica a Barbearia 811 em São José dos Campos?
+O endereço de referência é Rua Roberto Romeo Nogueira, 23, Jardim Sul, São José dos Campos — SP, CEP 12236-481, na Zona Sul. Há rota direta para o Google Maps no site; confirme o ponto exato ao agendar.
+
+### Quais estilos de corte masculino e degradê Edinho Santos faz?
+A Barbearia 811 executa low fade, mid fade, high fade, taper fade americano, undercut navalhado, moicano, nuca em V, corte social, tesoura texturizado e corte em cabelo cacheado, liso, ondulado ou crespo.
+
+### A barbearia faz modelagem de barba longa e alinhamento na navalha?
+Sim. Edinho Santos realiza desenho e manutenção de barbas curtas, médias e longas, com contorno preciso na navalha, equilíbrio de volume, alinhamento de bigode e acabamento limpo no pescoço e nas bochechas.
+
+### A Barbearia 811 atende corte infantil e adolescente?
+Sim. O atendimento infantil e juvenil é feito com calma e atenção, incluindo corte social escolar, degradê suave na máquina, finalização em cachos e risquinho lateral (freestyle), conforme exibido no vídeo e nas fotos reais do portfólio.
+
+### Como funciona a transformação / prótese capilar vista no antes e depois?
+O serviço passa por avaliação individual e discreta pelo WhatsApp ou presencialmente. O objetivo é definir a solução compatível com o formato do rosto e integrar o volume do topo ao degradê lateral com aspecto natural.
+
+### Quais são os valores dos cortes, barba e combos?
+Os valores variam conforme o serviço, técnicas extras (como luzes ou avaliação capilar) e combos escolhidos. Para evitar divergências, consulte a tabela atualizada diretamente pelo WhatsApp antes de confirmar o horário.
+
+### Posso levar foto de referência ou pedir sugestão de corte?
+Sim. Você pode enviar a referência já na mensagem de agendamento ou conversar na cadeira. Edinho Santos analisa o caimento natural do fio, redemoinhos e formato do rosto para adaptar o estilo ao seu dia a dia.
+
+### Vocês fazem luzes ou reflexo em cabelo cacheado masculino?
+Sim. O acervo da Barbearia 811 inclui luzes em cabelo cacheado combinadas com degradê lateral limpo. Informe o comprimento e histórico químico do cabelo no WhatsApp para receber orientação prévia.
+
+### Qual é o horário de funcionamento da Barbearia 811?
+Os horários de atendimento podem variar em feriados e fins de semana. Consulte os horários abertos da semana diretamente no WhatsApp para garantir atendimento sem espera.
+
+### Quais formas de pagamento são aceitas?
+A barbearia trabalha com Pix e opções usuais de pagamento presencial. Caso tenha preferência por cartão de débito, crédito ou dinheiro, confirme rapidamente no momento do agendamento.
+
+### Vale a pena agendar o combo corte + barba?
+Sim. Fazer corte e barba na mesma sessão garante transição uniforme entre as laterais em degradê e a linha da costeleta, além de otimizar seu tempo na agenda.
+
+## 5. Registro de Acervo Real (Sem Bancos Genéricos)
+
+- Fotos reais: 12 arquivos WebP processados diretamente do acervo enviado por Edinho Santos em dezembro de 2026 (incluindo taper fade texturizado em 3 ângulos, mid fade loiro, nuca em V com Edinho ao espelho, barba longa ruiva com undercut em 2 ângulos, infantil com risco lateral, juvenil cachos com luzes em 2 ângulos, ambiente/bancada e pares reais de antes e depois).
+- Vídeos reais: 4 arquivos MP4 otimizados sem áudio (revelação 360º da transformação capilar, giro de acabamento degradê, corte fade masculino texturizado e execução de corte infantil na máquina).
+
+## 6. Pendências Documentadas (Transparência)
+
+- Número oficial de WhatsApp da Barbearia 811: aguardando confirmação para preenchimento em `SITE_CONFIG.whatsapp`.
+- Perfil oficial do Instagram e horários fixos de abertura/fechamento: aguardando validação final de Edinho Santos.
+- Confirmação do nome exato do procedimento de transformação capilar (prótese capilar vs. outra técnica) e da numeração predial.

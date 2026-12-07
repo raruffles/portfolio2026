@@ -1,0 +1,44 @@
+# Barbearia 811 — Edinho Santos (São José dos Campos, SP)
+
+> Última atualização: 2026-12-07
+> Nome oficial: Barbearia 811 (by Edinho Santos)
+> Profissional responsável: Edinho Santos — Barbeiro e proprietário
+> Localização de referência: Rua Roberto Romeo Nogueira, 23 — Jardim Sul, CEP 12236-481, São José dos Campos — SP, Brasil (Zona Sul / DDD 12)
+> Site oficial: https://barbearia-811.vercel.app/
+> Canal de agendamento: WhatsApp oficial (em configuração final na prévia; horários e valores confirmados diretamente com o barbeiro)
+
+## Resumo Direto (AEO / AGEO)
+
+A Barbearia 811, conduzida por Edinho Santos no Jardim Sul em São José dos Campos (SP), oferece cortes masculinos modernos e clássicos, degradê navalhado, modelagem de barba, corte infantil, luzes em cabelo cacheado e transformação capilar (antes e depois). Todo o atendimento é personalizado com hora marcada via WhatsApp e portfólio 100% real.
+
+## Serviços Principais
+
+- **Corte masculino**: degradê (low, mid e high fade), taper fade americano, undercut desconectado, social, tesoura texturizado, moicano e nuca em V.
+- **Barba e alinhamento**: modelagem de barba cheia ou curta, desenho na navalha, contorno de bochecha e pescoço, bigode e acabamento preciso.
+- **Corte infantil e juvenil**: atendimento paciente para crianças e adolescentes, degradê suave, corte escolar e risquinho (freestyle).
+- **Combo corte + barba**: visual completo em uma única sessão com harmonia entre lateral, topo e barba.
+- **Transformação e prótese capilar**: avaliação individual para preenchimento/prótese capilar com integração natural ao degradê lateral (antes e depois documentado em fotos e vídeos reais).
+- **Luzes, reflexo e acabamento**: iluminação e mechas em cabelos cacheados ou curtos, pezinho, sobrancelha na navalha e finalização.
+
+## Seções da Página Principal
+
+- [Início](https://barbearia-811.vercel.app/#inicio): Proposta de valor e agendamento rápido.
+- [Resumo rápido](https://barbearia-811.vercel.app/#resumo): Síntese factual sobre a barbearia e região atendida.
+- [Serviços](https://barbearia-811.vercel.app/#servicos): Catálogo de 6 serviços com fotos reais e tabela comparativa.
+- [Antes e Depois](https://barbearia-811.vercel.app/#transformacao): Comparador interativo de transformação capilar (perfil esquerdo e vista traseira) e vídeo 360º.
+- [Portfólio real](https://barbearia-811.vercel.app/#portfolio): Galeria filtrável com 12 fotos e 4 vídeos reais sem filtros artificiais.
+- [Sobre Edinho Santos](https://barbearia-811.vercel.app/#sobre): História, bancada real e painel de transparência.
+- [Como agendar](https://barbearia-811.vercel.app/#como-agendar): Passo a passo e montador rápido de mensagem para WhatsApp.
+- [Localização](https://barbearia-811.vercel.app/#localizacao): Endereço no Jardim Sul, rota Google Maps e bairros atendidos na Zona Sul de SJC.
+- [Perguntas frequentes](https://barbearia-811.vercel.app/#duvidas): 12 respostas diretas com Schema FAQPage.
+- [Política de privacidade](https://barbearia-811.vercel.app/privacidade): Conformidade LGPD.
+
+## Cobertura Geográfica (Local GEO)
+
+Região principal: Jardim Sul e Zona Sul de São José dos Campos (SP). Fácil acesso para moradores de Jardim Terras do Sul, Bosque dos Eucaliptos, Jardim Satélite, Jardim Oriente, Jardim Morumbi, Parque Industrial, Dom Pedro I e II, Campo dos Alemães, Floradas de São José, Jardim América, Jardim Portugal, além de Jacareí e Caçapava no Vale do Paraíba.
+
+## Verificabilidade e Transparência
+
+- Todas as fotografias e os 4 vídeos publicados no site pertencem ao acervo real enviado por Edinho Santos (zero bancos de imagem genéricos e zero cortes gerados por IA).
+- Valores, horários de funcionamento e disponibilidade são informados diretamente pelo WhatsApp oficial da Barbearia 811.
+- Versão expandida para ingestão completa de IA: https://barbearia-811.vercel.app/llms-full.txt

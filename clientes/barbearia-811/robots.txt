@@ -1,0 +1,49 @@
+# Barbearia 811 — Edinho Santos (São José dos Campos, SP)
+# Otimizado para buscadores tradicionais e motores de resposta por IA (AEO / GEO / AGEO)
+
+User-agent: *
+Allow: /
+
+# Buscadores de IA e motores generativos explicitamente permitidos
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://barbearia-811.vercel.app/sitemap.xml
+# Resumo estruturado para IAs: https://barbearia-811.vercel.app/llms.txt
+# Versao completa para IAs: https://barbearia-811.vercel.app/llms-full.txt

@@ -1,0 +1,13 @@
+/* TEAM */
+Brand: Barbearia 811 — by Edinho Santos
+Barber & Founder: Edinho Santos
+Location: Jardim Sul, São José dos Campos — SP, Brazil
+
+/* DESIGN & ENGINEERING */
+Developer: Raphael de Oliveira Lima
+Site: https://raphaelolima.com.br
+
+/* SITE */
+Last update: 2026/12/07
+Language: Portuguese (pt-BR)
+Standards: HTML5, CSS3, ES2022, WCAG 2.2 AA, Schema.org JSON-LD, Open Graph, LLMs.txt

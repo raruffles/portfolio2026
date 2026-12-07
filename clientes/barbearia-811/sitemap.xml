@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://barbearia-811.vercel.app/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/og-barbearia-811.jpg</image:loc>
+      <image:title>Barbearia 811 por Edinho Santos em São José dos Campos</image:title>
+      <image:caption>Barbearia masculina no Jardim Sul, São José dos Campos — cortes modernos, degradê, barba, corte infantil e transformação capilar.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/hero-taper-fade.webp</image:loc>
+      <image:title>Corte masculino taper fade texturizado com nuca em V</image:title>
+      <image:caption>Taper fade texturizado executado por Edinho Santos na Barbearia 811, São José dos Campos.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/barba-undercut-perfil.webp</image:loc>
+      <image:title>Barba cheia modelada e undercut navalhado desconectado</image:title>
+      <image:caption>Modelagem de barba longa com alinhamento na navalha e corte undercut na Barbearia 811.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/corte-fade-loiro.webp</image:loc>
+      <image:title>Degradê navalhado mid fade loiro com barba alinhada</image:title>
+      <image:caption>Mid fade navalhado com acabamento limpo e barba curta alinhada na Barbearia 811 em SJC.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/corte-cachos-luzes-frente.webp</image:loc>
+      <image:title>Corte juvenil em cabelo cacheado com luzes e degradê</image:title>
+      <image:caption>Luzes em cachos masculinos combinadas com fade lateral na Barbearia 811.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/corte-infantil-risco.webp</image:loc>
+      <image:title>Corte infantil degradê com risquinho navalhado</image:title>
+      <image:caption>Corte infantil com degradê suave e risco lateral executado por Edinho Santos.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/transformacao-depois-sorriso.webp</image:loc>
+      <image:title>Transformação capilar masculina antes e depois com fade</image:title>
+      <image:caption>Resultado real de transformação capilar masculina integrada ao degradê na Barbearia 811.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://barbearia-811.vercel.app/assets/sobre-edinho-espaco.webp</image:loc>
+      <image:title>Edinho Santos na bancada da Barbearia 811 no Jardim Sul</image:title>
+      <image:caption>Ambiente interno real da Barbearia 811 com sofá de espera, café e bancada equipada em São José dos Campos.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://barbearia-811.vercel.app/privacidade</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
