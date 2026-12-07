@@ -1,0 +1,26 @@
+# Estúdio Espaço Origem — São José dos Campos (SP)
+# Atualize o domínio do Sitemap antes de publicar em produção.
+
+User-agent: *
+Allow: /
+
+# Crawlers de busca e síntese por IA (AEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://espacoorigem.com.br/sitemap.xml

@@ -17,9 +17,26 @@
     { "source": "/lu-dias-concept", "destination": "/previas/lu-dias-concept/index.html" },
     { "source": "/lu-dias-concept/(.*)", "destination": "/previas/lu-dias-concept/$1" },
     { "source": "/previa/lu-dias-concept", "destination": "/previas/lu-dias-concept/index.html" },
-    { "source": "/previa/lu-dias-concept/(.*)", "destination": "/previas/lu-dias-concept/$1" }
+    { "source": "/previa/lu-dias-concept/(.*)", "destination": "/previas/lu-dias-concept/$1" },
+    { "source": "/espaco-origem", "destination": "/clientes/espaco-origem/index.html" },
+    { "source": "/espaco-origem/tatuagem", "destination": "/clientes/espaco-origem/tatuagem/index.html" },
+    { "source": "/espaco-origem/barbearia", "destination": "/clientes/espaco-origem/barbearia/index.html" },
+    { "source": "/espaco-origem/body-piercing", "destination": "/clientes/espaco-origem/body-piercing/index.html" },
+    { "source": "/espaco-origem/o-espaco", "destination": "/clientes/espaco-origem/o-espaco/index.html" },
+    { "source": "/espaco-origem/contato", "destination": "/clientes/espaco-origem/contato/index.html" },
+    { "source": "/espaco-origem/privacidade", "destination": "/clientes/espaco-origem/privacidade/index.html" },
+    { "source": "/espaco-origem/(.*)", "destination": "/clientes/espaco-origem/$1" }
   ],
   "headers": [
+    {
+      "source": "/clientes/espaco-origem/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
     {
       "source": "/previas/lu-dias-concept/assets/(.*)",
       "headers": [

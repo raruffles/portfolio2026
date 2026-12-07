@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+>
+  <!-- Atualize o domínio base https://espacoorigem.com.br para o domínio oficial antes da publicação -->
+  <url>
+    <loc>https://espacoorigem.com.br/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-leao-borboleta.webp</image:loc>
+      <image:title>Tatuagem realista de leão com olho âmbar e borboleta em São José dos Campos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-lettering-familia.webp</image:loc>
+      <image:title>Tatuagem lettering Família no pé — Estúdio Espaço Origem SJC</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://espacoorigem.com.br/assets/barbearia-poster.webp</video:thumbnail_loc>
+      <video:title>Acabamento de corte masculino e degradê na Barbearia Espaço Origem SJC</video:title>
+      <video:description>Registro real de finalização de corte masculino clássico e fade realizado no Estúdio Espaço Origem, Parque Nova Esperança, São José dos Campos.</video:description>
+      <video:content_loc>https://espacoorigem.com.br/assets/barbearia-acabamento.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/tatuagem/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-leao-borboleta.webp</image:loc>
+      <image:title>Tatuagem leão preto e cinza com borboleta amarela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-agua-viva-colorida.webp</image:loc>
+      <image:title>Tatuagem água-viva azul e roxa colorida</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-geek-pokemon-colorida.webp</image:loc>
+      <image:title>Tatuagem colorida geek Jigglypuff e Pikachu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/tattoo-coroa-lettering.webp</image:loc>
+      <image:title>Tatuagem coroa com lettering no peito</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/barbearia/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/barbearia-corte-classico.webp</image:loc>
+      <image:title>Corte clássico masculino e acabamento degradê em SJC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/barbearia-corte-cacheado.webp</image:loc>
+      <image:title>Corte masculino para cabelo cacheado no Parque Nova Esperança SJC</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://espacoorigem.com.br/assets/barbearia-poster.webp</video:thumbnail_loc>
+      <video:title>Vídeo real de acabamento na Barbearia Espaço Origem SJC</video:title>
+      <video:description>Detalhe de corte clássico e degradê executado na barbearia do Estúdio Espaço Origem em São José dos Campos.</video:description>
+      <video:content_loc>https://espacoorigem.com.br/assets/barbearia-acabamento.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/body-piercing/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/piercing-editorial-orelha.webp</image:loc>
+      <image:title>Referência ilustrativa de body piercing auricular conch, hélix e tragus em SJC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/piercing-editorial-nariz.webp</image:loc>
+      <image:title>Referência ilustrativa de body piercing nostril e septo dourado em SJC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://espacoorigem.com.br/assets/piercing-editorial-curadoria.webp</image:loc>
+      <image:title>Referência ilustrativa de projeto auricular daith e hélix duplo em SJC</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/o-espaco/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/contato/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://espacoorigem.com.br/privacidade/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

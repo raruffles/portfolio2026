@@ -1,0 +1,24 @@
+{
+  "name": "Estúdio Espaço Origem — Tatuagem, Barbearia e Body Piercing em SJC",
+  "short_name": "Espaço Origem",
+  "description": "Tatuagem autoral, barbearia e body piercing no Parque Nova Esperança, São José dos Campos, com bar, bebidas, bilhar, sala de jogos e área kids.",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
