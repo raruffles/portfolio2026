@@ -119,6 +119,13 @@ function initMobileDrawer() {
 /* --------------------------------------------------------------------------
    2. Service Card Dual-Angle Real Photo Toggle
    -------------------------------------------------------------------------- */
+function makeIcon(biClass) {
+  const i = document.createElement('i');
+  i.className = `bi ${biClass}`;
+  i.setAttribute('aria-hidden', 'true');
+  return i;
+}
+
 function initServicePhotoSwap() {
   document.querySelectorAll('.service-photo-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -127,7 +134,10 @@ function initServicePhotoSwap() {
       btn.setAttribute('aria-pressed', String(next));
       const hint = btn.querySelector('.photo-swap-hint');
       if (hint) {
-        hint.textContent = next ? '↺ Voltar foto' : '↔ Outro ângulo';
+        hint.replaceChildren(
+          makeIcon(next ? 'bi-arrow-counterclockwise' : 'bi-arrow-left-right'),
+          document.createTextNode(next ? ' Voltar foto' : ' Outro ângulo')
+        );
       }
     });
   });
@@ -213,7 +223,7 @@ function syncInlineVideoBtn(card, isPlaying) {
   if (!btn) return;
   btn.setAttribute('aria-pressed', String(isPlaying));
   btn.setAttribute('aria-label', isPlaying ? 'Pausar prévia do vídeo' : 'Reproduzir prévia do vídeo');
-  btn.textContent = isPlaying ? '❚❚' : '▶';
+  btn.replaceChildren(makeIcon(isPlaying ? 'bi-pause-fill' : 'bi-play-fill'));
 }
 
 function initColorToggles() {
@@ -587,7 +597,9 @@ function initStickyMobileBar() {
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        bar.classList.toggle('is-visible', !entry.isIntersecting);
+        const show = !entry.isIntersecting;
+        bar.classList.toggle('is-visible', show);
+        document.body.classList.toggle('has-mobile-bar', show);
       });
     },
     { threshold: 0.15 }

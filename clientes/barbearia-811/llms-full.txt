@@ -75,6 +75,26 @@ A barbearia trabalha com Pix e opções usuais de pagamento presencial. Caso ten
 ### Vale a pena agendar o combo corte + barba?
 Sim. Fazer corte e barba na mesma sessão garante transição uniforme entre as laterais em degradê e a linha da costeleta, além de otimizar seu tempo na agenda.
 
+### Vale a pena ir de Jacareí para cortar cabelo em São José dos Campos?
+Sim. A Barbearia 811 fica no Jardim Sul, entrada da Zona Sul de São José dos Campos — lado mais próximo de Jacareí no eixo da Via Dutra — permitindo atendimento com hora marcada sem atravessar o centro de SJC. Página dedicada: https://barbearia-811.vercel.app/jacarei-sjc
+
+### Vocês indicam ou trabalham com pomada capilar, gel e produtos para barba?
+Orientamos o finalizador ideal para seu tipo de fio — como pomada efeito matte, seco ou molhado, gel fixador, cera, pasta, pó modelador, óleo, balm e shampoo para barba. Consulte a disponibilidade de itens na bancada pelo WhatsApp.
+
+### A barbearia orienta quem tem queda de cabelo, entradas ou usa minoxidil?
+Avaliamos cortes estratégicos, hidratação/reconstrução e transformação ou prótese capilar para disfarçar entradas e afinamento. Para uso de medicamentos como minoxidil no cabelo ou na barba, recomendamos sempre acompanhamento médico ou dermatológico.
+
+### Vocês fazem platinado, nevado, luzes ou matização masculina em SJC?
+Realizamos luzes e iluminação em cabelos cacheados e curtos; serviços de platinado, nevado, descoloração global, coloração ou matização passam por consulta prévia de histórico químico e disponibilidade pelo WhatsApp.
+
+## 4.1 Páginas Institucionais & Eixo Jacareí–SJC
+
+- https://barbearia-811.vercel.app/jacarei-sjc — Guia para moradores de Jacareí que procuram barbearia em São José dos Campos (Zona Sul / Vale do Paraíba).
+- https://barbearia-811.vercel.app/sobre-o-site — Ficha técnica, segurança HTTPS/CSP, acessibilidade WCAG 2.2 AA e prévia Open Graph WhatsApp.
+- https://barbearia-811.vercel.app/privacidade — Política de Privacidade (LGPD).
+- https://barbearia-811.vercel.app/termos — Termos de Uso (CDC).
+- https://barbearia-811.vercel.app/cookies — Política de Cookies & Cache local.
+
 ## 5. Registro de Acervo Real (Sem Bancos Genéricos)
 
 - Fotos reais: 12 arquivos WebP processados diretamente do acervo enviado por Edinho Santos em dezembro de 2026 (incluindo taper fade texturizado em 3 ângulos, mid fade loiro, nuca em V com Edinho ao espelho, barba longa ruiva com undercut em 2 ângulos, infantil com risco lateral, juvenil cachos com luzes em 2 ângulos, ambiente/bancada e pares reais de antes e depois).

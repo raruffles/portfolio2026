@@ -64,7 +64,7 @@
   }
 
   function resolvePolicyHref(slug) {
-    const isSub = /\/(privacidade|termos|cookies|sobre-o-site)(\/|$)/.test(location.pathname);
+    const isSub = /\/(privacidade|termos|cookies|sobre-o-site|jacarei-sjc)(\/|$)/.test(location.pathname);
     return isSub ? `../${slug}/` : `${slug}/`;
   }
 
@@ -123,8 +123,7 @@
       type: 'button',
       class: 'modal-close',
       'aria-label': 'Fechar preferências de cookies e cache',
-      text: '×',
-    });
+    }, [el('i', { class: 'bi bi-x-lg', 'aria-hidden': 'true' })]);
 
     const togglePrefs = el('input', { type: 'checkbox', id: 'ck-prefs', class: 'consent-check' });
     const toggleAnalytics = el('input', { type: 'checkbox', id: 'ck-analytics', class: 'consent-check' });
@@ -189,10 +188,12 @@
     function hideBanner() {
       banner.hidden = true;
       banner.classList.remove('is-open');
+      document.body.classList.remove('has-consent-banner');
     }
 
     function showBanner() {
       banner.hidden = false;
+      document.body.classList.add('has-consent-banner');
       requestAnimationFrame(() => banner.classList.add('is-open'));
     }
 

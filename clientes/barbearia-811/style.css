@@ -41,7 +41,7 @@
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 14px;
-  --header-h: 68px;
+  --header-h: 74px;
 
   /* Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -335,8 +335,9 @@ p:last-child {
 }
 
 .brand-logo {
-  width: 148px;
+  width: 170px;
   height: auto;
+  image-rendering: -webkit-optimize-contrast;
 }
 
 .nav-desktop {
@@ -1736,9 +1737,9 @@ p:last-child {
 }
 
 .footer-logo {
-  width: 170px;
+  width: 218px;
   height: auto;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .footer-col h3 {
@@ -1995,7 +1996,7 @@ dialog.lightbox {
   }
 
   .brand-logo {
-    width: 178px;
+    width: 208px;
   }
 
   .hero {
@@ -2075,7 +2076,11 @@ dialog.lightbox {
     grid-template-columns: 1.4fr 0.9fr 1.15fr 0.95fr;
   }
   :root {
-    --header-h: 76px;
+    --header-h: 84px;
+  }
+
+  .brand-logo {
+    width: 226px;
   }
 
   .menu-toggle {
@@ -2583,5 +2588,216 @@ dialog.lightbox {
   .wa-mock-grid,
   .doc-kv {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================================================
+   Bootstrap Icons Alignment, Care Grid (#cuidados) & Mini Floating WhatsApp
+   ========================================================================== */
+.bi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  vertical-align: -0.08em;
+}
+
+.btn .bi-whatsapp {
+  font-size: 1.05rem;
+}
+
+.pillar-icon.bi {
+  font-size: 1.35rem;
+  width: 24px;
+  height: 24px;
+  color: var(--ink);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.hero-proof .bi {
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.hero-rule .bi {
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.faq-plus .bi {
+  font-size: 1rem;
+}
+
+.modal-close .bi,
+.drawer-close .bi {
+  font-size: 1rem;
+}
+
+.lb-nav-btn .bi {
+  font-size: 1.15rem;
+}
+
+.video-inline-btn .bi {
+  font-size: 1rem;
+}
+
+.photo-swap-hint .bi {
+  font-size: 0.78rem;
+}
+
+/* Care / Products / Restoration 3-column grid */
+.care-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.care-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(20px, 2.6vw, 26px);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.section:not(.section-alt) .care-card {
+  background: var(--surface);
+}
+
+.care-card:hover {
+  border-color: var(--line-strong);
+}
+
+.care-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.care-card p {
+  font-size: 0.87rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.care-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: auto 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.care-tags li {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  padding: 3px 8px;
+  border-radius: 3px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+}
+
+.geo-highlight {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+}
+
+@media (min-width: 768px) {
+  .care-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .geo-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mini Floating Fixed WhatsApp Button (Pure B&W, Zero Overlap) */
+.wa-float {
+  position: fixed;
+  right: 16px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 48;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #f7f7f7;
+  color: #080808;
+  border: 2px solid #080808;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.35);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  transition: transform var(--t-fast) var(--ease), bottom var(--t-med) var(--ease), background-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+
+.wa-float:hover {
+  transform: translateY(-3px) scale(1.04);
+  background: #080808;
+  color: #f7f7f7;
+  border-color: #f7f7f7;
+}
+
+.wa-float-tip {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  background: #111111;
+  color: #f7f7f7;
+  border: 1px solid var(--line-strong);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  transition: opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+
+@media (hover: hover) {
+  .wa-float:hover .wa-float-tip,
+  .wa-float:focus-visible .wa-float-tip {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+}
+
+/* Lift floating WhatsApp cleanly above sticky mobile bar / LGPD cookie banner */
+body.has-mobile-bar .wa-float {
+  bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+}
+
+body.has-consent-banner .wa-float {
+  bottom: calc(168px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .wa-float {
+    right: 22px;
+    bottom: 22px;
+  }
+
+  body.has-mobile-bar .wa-float {
+    bottom: 22px;
+  }
+
+  body.has-consent-banner .wa-float {
+    bottom: 108px;
   }
 }

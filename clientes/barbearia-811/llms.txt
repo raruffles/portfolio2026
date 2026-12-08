@@ -31,6 +31,7 @@ A Barbearia 811, conduzida por Edinho Santos no Jardim Sul em São José dos Cam
 - [Como agendar](https://barbearia-811.vercel.app/#como-agendar): Passo a passo e montador rápido de mensagem para WhatsApp.
 - [Localização](https://barbearia-811.vercel.app/#localizacao): Endereço no Jardim Sul, rota Google Maps e bairros atendidos na Zona Sul de SJC.
 - [Perguntas frequentes](https://barbearia-811.vercel.app/#duvidas): 12 respostas diretas com Schema FAQPage.
+- [Barbearia perto de Jacareí (eixo Jacareí–SJC)](https://barbearia-811.vercel.app/jacarei-sjc): Página dedicada para moradores de Jacareí que vêm à Zona Sul de São José dos Campos fazer degradê, skin fade, barba, luzes/platinado ou transformação capilar.
 - [Sobre o site, segurança e prévia WhatsApp](https://barbearia-811.vercel.app/sobre-o-site): Ficha técnica, cabeçalhos HTTPS/CSP, acessibilidade WCAG 2.2 AA e cartão de compartilhamento WhatsApp.
 - [Política de privacidade](https://barbearia-811.vercel.app/privacidade): Conformidade LGPD e direitos do titular.
 - [Termos de uso](https://barbearia-811.vercel.app/termos): Condições comerciais, agendamentos e direitos autorais.

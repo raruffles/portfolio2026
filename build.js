@@ -59,7 +59,8 @@ const b811Bases = [
   ['clientes/barbearia-811/privacidade/index.html', '/clientes/barbearia-811/privacidade/'],
   ['clientes/barbearia-811/termos/index.html', '/clientes/barbearia-811/termos/'],
   ['clientes/barbearia-811/cookies/index.html', '/clientes/barbearia-811/cookies/'],
-  ['clientes/barbearia-811/sobre-o-site/index.html', '/clientes/barbearia-811/sobre-o-site/']
+  ['clientes/barbearia-811/sobre-o-site/index.html', '/clientes/barbearia-811/sobre-o-site/'],
+  ['clientes/barbearia-811/jacarei-sjc/index.html', '/clientes/barbearia-811/jacarei-sjc/']
 ];
 for (const [rel, baseHref] of b811Bases) {
   const target = path.join(dist, rel);
