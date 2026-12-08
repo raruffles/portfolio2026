@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#080808" />
+  <script>(function(){var p=location.pathname;if(/\/cookies$/.test(p)){var b=document.createElement('base');b.href=p+'/';document.head.appendChild(b);}})();</script>
+  <title>Política de Cookies &amp; Cache | Barbearia 811</title>
+  <meta name="description" content="Entenda quais cookies e dados de cache local a Barbearia 811 usa, como gerenciar preferências e como limpar o armazenamento no seu navegador." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://barbearia-811.vercel.app/cookies" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Barbearia 811 | Edinho Santos" />
+  <meta property="og:url" content="https://barbearia-811.vercel.app/cookies" />
+  <meta property="og:title" content="Política de Cookies &amp; Cache | Barbearia 811" />
+  <meta property="og:description" content="Controle transparente de cookies, cache HTTP e localStorage no site da Barbearia 811 (LGPD)." />
+  <meta property="og:image" content="https://barbearia-811.vercel.app/assets/og-barbearia-811.jpg?v=2" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script defer src="../consent.js"></script>
+</head>
+<body class="doc-page">
+  <a href="#conteudo-doc" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="../" aria-label="Voltar para a página inicial da Barbearia 811">
+        <img class="brand-logo" src="../assets/logo-barbearia-811.png" alt="Barbearia 811 by Edinho Santos" width="160" height="43" />
+      </a>
+      <a class="btn btn-outline btn-sm" href="../">← Voltar ao site</a>
+    </div>
+  </header>
+
+  <main id="conteudo-doc" class="section">
+    <div class="wrap doc-wrap">
+      <nav class="doc-nav" aria-label="Páginas institucionais e legais">
+        <a href="../sobre-o-site/">Sobre o site</a>
+        <a href="../privacidade/">Privacidade (LGPD)</a>
+        <a href="../termos/">Termos de uso</a>
+        <a href="./" aria-current="page">Cookies &amp; cache</a>
+      </nav>
+
+      <span class="eyebrow">Armazenamento local</span>
+      <h1 class="doc-h1">Cookies &amp; Cache</h1>
+      <p class="doc-meta">
+        Última atualização: <time datetime="2026-12-08">8 de dezembro de 2026</time> · Controle direto no navegador
+      </p>
+
+      <div class="doc-status-card">
+        <div>
+          <span class="field-label" style="margin-bottom:4px">Estado atual neste navegador</span>
+          <p id="consent-live-status" style="margin:0;color:var(--ink);font-size:0.9rem">Verificando preferências…</p>
+        </div>
+        <div class="doc-status-btns">
+          <button type="button" class="btn btn-sm js-open-consent">Alterar preferências</button>
+          <button type="button" class="btn btn-outline btn-sm js-clear-cache">Limpar cache local</button>
+        </div>
+        <p id="cache-feedback" class="modal-status" aria-live="polite" style="margin:0"></p>
+      </div>
+
+      <div class="doc-sections">
+        <section>
+          <h2>1. Diferença entre cookies, localStorage e cache HTTP</h2>
+          <ul class="doc-list">
+            <li><strong>Cookies:</strong> pequenos arquivos de texto trocados entre navegador e servidor. Atualmente este site <strong>não cria cookies de publicidade ou rastreamento de terceiros</strong>.</li>
+            <li><strong>localStorage:</strong> armazenamento local no seu próprio aparelho, usado apenas para lembrar sua decisão no banner de privacidade e (se você permitir) sua preferência visual (P&amp;B ou Cor).</li>
+            <li><strong>Cache HTTP do navegador:</strong> guarda temporariamente fotos WebP, vídeos MP4 e fontes para economizar seus dados móveis e abrir a página quase instantaneamente nas próximas visitas (<code>Cache-Control: public, max-age=31536000, immutable</code> em <code>/assets/</code>).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. Inventário transparente de chaves usadas</h2>
+          <div class="table-scroll" role="region" aria-label="Tabela de chaves de armazenamento local" tabindex="0">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col">Nome / Tipo</th>
+                  <th scope="col">Categoria</th>
+                  <th scope="col">Finalidade</th>
+                  <th scope="col">Retenção</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>b811_consent_v1</strong> (localStorage)</td>
+                  <td>Essencial</td>
+                  <td>Guarda sua escolha no aviso de cookies e cache para não exibir o banner a cada visita.</td>
+                  <td>Até você limpar</td>
+                </tr>
+                <tr>
+                  <td><strong>b811_prefs_v1</strong> (localStorage)</td>
+                  <td>Preferências (opcional)</td>
+                  <td>Salva modo P&amp;B/Cor na galeria e último serviço selecionado (só gravado se você aceitar).</td>
+                  <td>Até desativar ou limpar</td>
+                </tr>
+                <tr>
+                  <td><strong>Cache HTTP <code>/assets/*</code></strong></td>
+                  <td>Técnico / performance</td>
+                  <td>Reduz consumo de 4G/5G ao reutilizar imagens WebP, logo e vídeos já baixados.</td>
+                  <td>Gerido pelo navegador</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2>3. Métricas e anúncios futuros</h2>
+          <p>Caso a Barbearia 811 decida ativar futuramente ferramentas de medição (como Google Analytics ou Meta Pixel), elas só serão executadas quando a categoria <strong>Métricas anônimas</strong> estiver explicitamente autorizada por você.</p>
+        </section>
+
+        <section>
+          <h2>4. Como limpar manualmente no seu navegador</h2>
+          <p>Além do botão “Limpar cache local” acima, você pode apagar cookies e cache nas configurações de privacidade do Chrome, Safari, Edge, Firefox ou Samsung Internet em <em>Configurações → Privacidade e segurança → Remover dados de navegação</em>.</p>
+        </section>
+      </div>
+
+      <div class="doc-actions">
+        <a class="btn btn-sm" href="../">← Voltar para a Barbearia 811</a>
+        <a class="btn btn-outline btn-sm" href="../privacidade/">Política de Privacidade</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bottom" style="padding-top:0">
+      <span>© 2026 Barbearia 811 · Edinho Santos — Jardim Sul, São José dos Campos — SP</span>
+      <div class="footer-legal-inline">
+        <a href="../sobre-o-site/">Sobre o site</a>
+        <a href="../privacidade/">Privacidade</a>
+        <a href="../termos/">Termos</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

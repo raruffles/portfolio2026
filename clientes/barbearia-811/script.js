@@ -218,18 +218,27 @@ function syncInlineVideoBtn(card, isPlaying) {
 
 function initColorToggles() {
   const pairs = [
-    { btnId: 'ba-color-toggle', targetId: 'ba-stage', labelOff: 'Ver em cor', labelOn: 'Voltar P&B' },
-    { btnId: 'portfolio-color-toggle', targetId: 'portfolio-grid', labelOff: 'Cor original', labelOn: 'Modo P&B' },
+    { key: 'baColor', btnId: 'ba-color-toggle', targetId: 'ba-stage', labelOff: 'Ver em cor', labelOn: 'Voltar P&B' },
+    { key: 'portfolioColor', btnId: 'portfolio-color-toggle', targetId: 'portfolio-grid', labelOff: 'Cor original', labelOn: 'Modo P&B' },
   ];
-  pairs.forEach(({ btnId, targetId, labelOff, labelOn }) => {
+  pairs.forEach(({ key, btnId, targetId, labelOff, labelOn }) => {
     const btn = document.getElementById(btnId);
     const target = document.getElementById(targetId);
     if (!btn || !target) return;
+
+    const applyState = (isColor) => {
+      target.classList.toggle('is-color', isColor);
+      btn.setAttribute('aria-pressed', String(isColor));
+      btn.textContent = isColor ? labelOn : labelOff;
+    };
+
+    const saved = window.B811Consent?.getPref(key);
+    if (saved === true) applyState(true);
+
     btn.addEventListener('click', () => {
       const next = !target.classList.contains('is-color');
-      target.classList.toggle('is-color', next);
-      btn.setAttribute('aria-pressed', String(next));
-      btn.textContent = next ? labelOn : labelOff;
+      applyState(next);
+      window.B811Consent?.savePref(key, next);
     });
   });
 }

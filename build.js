@@ -56,7 +56,10 @@ for (const dir of nestedDirsToCopy) {
 // Base estática no build dist para evitar 404 do preload scanner sob cleanUrls sem barra final
 const b811Bases = [
   ['clientes/barbearia-811/index.html', '/clientes/barbearia-811/'],
-  ['clientes/barbearia-811/privacidade/index.html', '/clientes/barbearia-811/privacidade/']
+  ['clientes/barbearia-811/privacidade/index.html', '/clientes/barbearia-811/privacidade/'],
+  ['clientes/barbearia-811/termos/index.html', '/clientes/barbearia-811/termos/'],
+  ['clientes/barbearia-811/cookies/index.html', '/clientes/barbearia-811/cookies/'],
+  ['clientes/barbearia-811/sobre-o-site/index.html', '/clientes/barbearia-811/sobre-o-site/']
 ];
 for (const [rel, baseHref] of b811Bases) {
   const target = path.join(dist, rel);
