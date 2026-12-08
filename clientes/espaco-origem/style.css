@@ -126,12 +126,12 @@ textarea:focus-visible,
   outline-offset: 3px;
 }
 
-.light button:focus-visible,
-.light a:focus-visible,
-.light summary:focus-visible,
-.light input:focus-visible,
-.light select:focus-visible,
-.light textarea:focus-visible {
+:is(.light, .light-alt) button:focus-visible,
+:is(.light, .light-alt) a:focus-visible,
+:is(.light, .light-alt) summary:focus-visible,
+:is(.light, .light-alt) input:focus-visible,
+:is(.light, .light-alt) select:focus-visible,
+:is(.light, .light-alt) textarea:focus-visible {
   outline-color: var(--gold-ink);
 }
 
@@ -279,7 +279,7 @@ article[id] {
   pointer-events: none;
 }
 
-.light.section-border-top::before {
+:is(.light, .light-alt).section-border-top::before {
   background: linear-gradient(90deg, rgba(125, 99, 40, 0.14), rgba(144, 114, 40, 0.55) 50%, rgba(125, 99, 40, 0.14));
 }
 
@@ -294,7 +294,7 @@ article[id] {
   color: var(--gold);
 }
 
-.light .eyebrow {
+:is(.light, .light-alt) .eyebrow {
   color: var(--gold-ink);
 }
 
@@ -325,7 +325,7 @@ article[id] {
   font-size: 15.5px;
 }
 
-.light .section-head-copy {
+:is(.light, .light-alt) .section-head-copy {
   color: var(--ink-muted);
 }
 
@@ -376,7 +376,7 @@ article[id] {
   transform: scale(0.97);
 }
 
-.light .btn {
+:is(.light, .light-alt) .btn {
   border-color: var(--gold-dark);
 }
 
@@ -440,7 +440,7 @@ article[id] {
   color: var(--gold-light);
 }
 
-.light .textlink:hover {
+:is(.light, .light-alt) .textlink:hover {
   color: var(--gold-ink);
 }
 
@@ -452,7 +452,7 @@ article[id] {
   letter-spacing: 0.01em;
 }
 
-.light .micro-note {
+:is(.light, .light-alt) .micro-note {
   color: var(--ink-muted);
 }
 
@@ -467,13 +467,21 @@ article[id] {
   min-height: var(--header-h);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
   padding: 12px var(--pad);
   background: rgba(13, 13, 13, 0.56);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: background-color 240ms var(--ease-out);
+}
+
+.header-inner {
+  width: 100%;
+  max-width: var(--max-w);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .header::after {
@@ -1492,6 +1500,21 @@ article[id] {
   50% { background-position: 100% 50%; }
 }
 
+
+.manifesto-logo-wordmark {
+  display: block;
+  width: clamp(240px, 44vw, 540px);
+  height: auto;
+  margin: 14px auto 0;
+  filter: drop-shadow(0 16px 44px rgba(217, 193, 121, 0.26));
+  transition: transform 420ms var(--ease-out), filter 420ms var(--ease-out);
+}
+
+.manifesto-full:hover .manifesto-logo-wordmark {
+  transform: scale(1.02);
+  filter: drop-shadow(0 20px 56px rgba(242, 227, 148, 0.34));
+}
+
 .manifesto-divider {
   width: min(260px, 56vw);
   height: 2px;
@@ -2087,11 +2110,11 @@ article[id] {
   line-height: 1.55;
 }
 
-.light .amenities-grid { border-top-color: var(--line-light); }
-.light .amenity-item { border-bottom-color: var(--line-light); }
-.light .amenity-item:nth-child(even) { border-left-color: var(--line-light); }
-.light .amenity-icon { color: var(--gold-ink); }
-.light .amenity-item p { color: var(--ink-muted); }
+:is(.light, .light-alt) .amenities-grid { border-top-color: var(--line-light); }
+:is(.light, .light-alt) .amenity-item { border-bottom-color: var(--line-light); }
+:is(.light, .light-alt) .amenity-item:nth-child(even) { border-left-color: var(--line-light); }
+:is(.light, .light-alt) .amenity-icon { color: var(--gold-ink); }
+:is(.light, .light-alt) .amenity-item p { color: var(--ink-muted); }
 
 .amenities-strip-3 {
   display: grid;
@@ -2257,14 +2280,14 @@ article[id] {
   font-size: 15px;
 }
 
-.light .process { border-top-color: var(--line-light); }
-.light .process article + article { border-left-color: var(--line-light); }
-.light .process .step-num {
+:is(.light, .light-alt) .process { border-top-color: var(--line-light); }
+:is(.light, .light-alt) .process article + article { border-left-color: var(--line-light); }
+:is(.light, .light-alt) .process .step-num {
   background: none;
   -webkit-text-fill-color: var(--gold-ink);
   color: var(--gold-ink);
 }
-.light .process p { color: var(--ink-muted); }
+:is(.light, .light-alt) .process p { color: var(--ink-muted); }
 
 /* ==========================================================================
    Data Tables & Evidence Panel
@@ -2296,7 +2319,7 @@ article[id] {
   white-space: nowrap;
 }
 
-.light .spec-table th {
+:is(.light, .light-alt) .spec-table th {
   color: var(--gold-ink);
   border-bottom-color: var(--line-light-strong);
 }
@@ -2308,7 +2331,7 @@ article[id] {
   color: #e4e0d7;
 }
 
-.light .spec-table td {
+:is(.light, .light-alt) .spec-table td {
   border-bottom-color: var(--line-light);
   color: var(--ink-muted);
 }
@@ -2322,7 +2345,7 @@ article[id] {
   font-weight: 700;
 }
 
-.light .spec-table td strong {
+:is(.light, .light-alt) .spec-table td strong {
   color: var(--black);
 }
 
@@ -2338,7 +2361,7 @@ article[id] {
   white-space: nowrap;
 }
 
-.light .spec-table .table-cta {
+:is(.light, .light-alt) .spec-table .table-cta {
   color: var(--gold-ink);
 }
 
@@ -2353,7 +2376,7 @@ article[id] {
   gap: 24px 32px;
 }
 
-.light .evidence-box,
+:is(.light, .light-alt) .evidence-box,
 .light-alt .evidence-box {
   background:
     linear-gradient(var(--ivory), var(--ivory)) padding-box,
@@ -2369,7 +2392,7 @@ article[id] {
   margin-bottom: 6px;
 }
 
-.light .evidence-item dt,
+:is(.light, .light-alt) .evidence-item dt,
 .light-alt .evidence-item dt {
   color: var(--gold-ink);
 }
@@ -2380,7 +2403,7 @@ article[id] {
   line-height: 1.55;
 }
 
-.light .evidence-item dd,
+:is(.light, .light-alt) .evidence-item dd,
 .light-alt .evidence-item dd {
   color: var(--ink-muted);
 }
@@ -2483,17 +2506,17 @@ article[id] {
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.24);
 }
 
-.light .wa-builder .eyebrow {
+:is(.light, .light-alt) .wa-builder .eyebrow {
   color: var(--gold-light);
 }
 
-.light .wa-builder .micro-note {
+:is(.light, .light-alt) .wa-builder .micro-note {
   color: var(--muted);
 }
 
-.light .wa-builder button:focus-visible,
-.light .wa-builder a:focus-visible,
-.light .wa-builder input:focus-visible {
+:is(.light, .light-alt) .wa-builder button:focus-visible,
+:is(.light, .light-alt) .wa-builder a:focus-visible,
+:is(.light, .light-alt) .wa-builder input:focus-visible {
   outline-color: var(--gold-light);
 }
 
@@ -3288,8 +3311,8 @@ dialog.lightbox::backdrop {
     border-left: 0;
     border-bottom: 1px solid var(--line);
   }
-  .light .process article,
-  .light .process article + article {
+  :is(.light, .light-alt) .process article,
+  :is(.light, .light-alt) .process article + article {
     border-bottom-color: var(--line-light);
   }
   .cross-grid {
