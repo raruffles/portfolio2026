@@ -833,4 +833,34 @@
   initLightbox();
   initWaBuilders();
   initReveal();
+
+  // LGPD Cookie & Cache Consent Banner
+  (function initConsentBanner() {
+    var KEY = 'eo_consent_v1';
+    try {
+      if (localStorage.getItem(KEY)) return;
+    } catch (e) {
+      return;
+    }
+    var isSub = /\/(tatuagem|barbearia|body-piercing|o-espaco|contato|privacidade)\b/.test(location.pathname);
+    var privHref = isSub ? '../privacidade/index.html' : 'privacidade/index.html';
+    var bar = document.createElement('aside');
+    bar.className = 'consent-bar';
+    bar.setAttribute('role', 'dialog');
+    bar.setAttribute('aria-label', 'Preferências de cookies e cache');
+    bar.innerHTML =
+      '<p>Utilizamos cookies essenciais e cache local para melhorar a velocidade e sua experiência, conforme a LGPD. Leia nossa <a href="' + privHref + '">Política de Privacidade</a>.</p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="consent-btn consent-btn-primary" data-consent="all">Aceitar cookies e cache</button>' +
+      '<button type="button" class="consent-btn" data-consent="essential">Apenas essenciais</button>' +
+      '</div>';
+    bar.addEventListener('click', function (ev) {
+      var btn = ev.target.closest('[data-consent]');
+      if (!btn) return;
+      try { localStorage.setItem(KEY, btn.getAttribute('data-consent')); } catch (e) {}
+      bar.remove();
+    });
+    document.body.appendChild(bar);
+  })();
+
 })();
