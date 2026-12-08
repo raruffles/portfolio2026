@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Barbearia 811">
-  <rect width="64" height="64" rx="12" fill="#09090a"/>
-  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#d6b272" stroke-width="1.5" stroke-opacity="0.85"/>
-  <text x="32" y="21" text-anchor="middle" fill="#d6b272" font-family="Arial Narrow, Impact, sans-serif" font-size="7" font-weight="700" letter-spacing="1.6">BARBEARIA</text>
-  <text x="32" y="44" text-anchor="middle" fill="#f5f4f0" font-family="Arial Narrow, Impact, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.8">811</text>
-  <rect x="20" y="49" width="24" height="2" rx="1" fill="#d6b272"/>
+  <rect width="64" height="64" rx="12" fill="#080808"/>
+  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.38"/>
+  <text x="32" y="21" text-anchor="middle" fill="#c8c8c8" font-family="Arial Narrow, Impact, sans-serif" font-size="7" font-weight="700" letter-spacing="1.6">BARBEARIA</text>
+  <text x="32" y="44" text-anchor="middle" fill="#f7f7f7" font-family="Arial Narrow, Impact, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.8">811</text>
+  <rect x="20" y="49" width="24" height="2" rx="1" fill="#f7f7f7"/>
 </svg>

@@ -209,10 +209,29 @@ function initPortfolioFilters() {
 
 function syncInlineVideoBtn(card, isPlaying) {
   const btn = card.querySelector('.video-inline-btn');
+  card.classList.toggle('is-playing', isPlaying);
   if (!btn) return;
   btn.setAttribute('aria-pressed', String(isPlaying));
   btn.setAttribute('aria-label', isPlaying ? 'Pausar prévia do vídeo' : 'Reproduzir prévia do vídeo');
   btn.textContent = isPlaying ? '❚❚' : '▶';
+}
+
+function initColorToggles() {
+  const pairs = [
+    { btnId: 'ba-color-toggle', targetId: 'ba-stage', labelOff: 'Ver em cor', labelOn: 'Voltar P&B' },
+    { btnId: 'portfolio-color-toggle', targetId: 'portfolio-grid', labelOff: 'Cor original', labelOn: 'Modo P&B' },
+  ];
+  pairs.forEach(({ btnId, targetId, labelOff, labelOn }) => {
+    const btn = document.getElementById(btnId);
+    const target = document.getElementById(targetId);
+    if (!btn || !target) return;
+    btn.addEventListener('click', () => {
+      const next = !target.classList.contains('is-color');
+      target.classList.toggle('is-color', next);
+      btn.setAttribute('aria-pressed', String(next));
+      btn.textContent = next ? labelOn : labelOff;
+    });
+  });
 }
 
 function initInlineVideos() {
@@ -577,6 +596,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfter();
   initPortfolioFilters();
   initInlineVideos();
+  initColorToggles();
   initStickyMobileBar();
   const openBooking = initBooking();
   initLightbox(openBooking);
