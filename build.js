@@ -53,4 +53,20 @@ for (const dir of nestedDirsToCopy) {
   }
 }
 
+// Base estática no build dist para evitar 404 do preload scanner sob cleanUrls sem barra final
+const b811Bases = [
+  ['clientes/barbearia-811/index.html', '/clientes/barbearia-811/'],
+  ['clientes/barbearia-811/privacidade/index.html', '/clientes/barbearia-811/privacidade/']
+];
+for (const [rel, baseHref] of b811Bases) {
+  const target = path.join(dist, rel);
+  if (fs.existsSync(target)) {
+    const html = fs.readFileSync(target, 'utf8').replace(
+      '<meta charset="utf-8" />',
+      `<meta charset="utf-8" />\n  <base href="${baseHref}" />`
+    );
+    fs.writeFileSync(target, html, 'utf8');
+  }
+}
+
 console.log('✓ Build concluído com sucesso em /dist (apenas cases oficiais do portfólio)');
