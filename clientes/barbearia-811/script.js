@@ -534,6 +534,21 @@ function initBooking() {
   return openBooking;
 }
 
+function initBaseSafeAnchors() {
+  if (!document.querySelector('base')) return;
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    const hash = link.getAttribute('href');
+    if (!hash || hash.length < 2) return;
+    link.addEventListener('click', (event) => {
+      const target = document.getElementById(hash.slice(1));
+      if (!target) return;
+      event.preventDefault();
+      target.scrollIntoView({ behavior: REDUCED_MOTION.matches ? 'auto' : 'smooth' });
+      history.replaceState(null, '', `${location.pathname}${hash}`);
+    });
+  });
+}
+
 function initStickyMobileBar() {
   const bar = document.querySelector('.mobile-bar');
   const hero = document.getElementById('inicio');
@@ -556,6 +571,7 @@ function initStickyMobileBar() {
    Boot
    -------------------------------------------------------------------------- */
 document.addEventListener('DOMContentLoaded', () => {
+  initBaseSafeAnchors();
   initMobileDrawer();
   initServicePhotoSwap();
   initBeforeAfter();

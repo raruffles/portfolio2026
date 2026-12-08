@@ -46,7 +46,7 @@ for (const dir of dirsToCopy) {
 }
 
 // Copiar projetos de clientes publicados em produção
-const nestedDirsToCopy = ['clientes/espaco-origem'];
+const nestedDirsToCopy = ['clientes/espaco-origem', 'clientes/barbearia-811'];
 for (const dir of nestedDirsToCopy) {
   if (fs.existsSync(dir)) {
     fs.cpSync(dir, path.join(dist, dir), { recursive: true });
