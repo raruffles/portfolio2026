@@ -26,7 +26,7 @@
     { "source": "/espaco-origem/contato", "destination": "/clientes/espaco-origem/contato/index.html" },
     { "source": "/espaco-origem/privacidade", "destination": "/clientes/espaco-origem/privacidade/index.html" },
     { "source": "/espaco-origem/(.*)", "destination": "/clientes/espaco-origem/$1" },
-    { "source": "/barbearia-811", "destination": "/clientes/barbearia-811/index.html" },
+    { "source": "/barbearia-811", "destination": "/clientes/barbearia-811" },
     { "source": "/barbearia-811/(.*)", "destination": "/clientes/barbearia-811/$1" }
   ],
   "headers": [
