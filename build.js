@@ -15,6 +15,7 @@ const filesToCopy = [
   '404.html',
   'robots.txt',
   'sitemap.xml',
+  'llms.txt',
   'CNAME',
   'mask.svg',
   'mais-solidario.html',

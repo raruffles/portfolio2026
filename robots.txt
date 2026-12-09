@@ -9,5 +9,21 @@ Disallow: /previa/
 Disallow: /previas/
 Disallow: /previa-*.html
 
+# Permitir indexação por buscadores de IA (GEO / AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 # Caminho do seu Sitemap
 Sitemap: https://raphaelolima.com.br/sitemap.xml
