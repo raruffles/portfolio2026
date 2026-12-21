@@ -481,29 +481,29 @@ small,
 }
 
 .modality-card {
-  background: #0b1b5e;
-  border: 1.5px solid #2b3e8f;
+  background: #eeeeee;
+  border: 2px solid transparent;
   border-radius: var(--radius-md);
   padding: 18px 20px;
   text-align: left;
-  color: #ffffff;
+  color: var(--oceano);
   transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease-editorial);
 }
 
 .modality-card:hover {
+  background: #ffffff;
   border-color: var(--solar);
-  background: #132673;
   transform: translateY(-2px);
 }
 
 .modality-card[aria-pressed='true'] {
+  background: #ffffff;
   border-color: var(--solar);
-  background: #132673;
 }
 
 .modality-card small {
   display: block;
-  color: var(--solar);
+  color: var(--atlantico);
   font-size: 11px;
   margin-bottom: 6px;
 }
@@ -512,7 +512,8 @@ small,
   display: block;
   font-family: var(--font-display);
   font-size: 19px;
-  font-weight: 500;
+  font-weight: 700;
+  color: var(--oceano);
   margin-bottom: 6px;
 }
 
@@ -520,7 +521,7 @@ small,
   display: block;
   font-size: 16px;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.92);
+  color: #1f2b59;
 }
 
 .steps {
@@ -1139,6 +1140,10 @@ small,
 
   .modality-choices {
     grid-template-columns: 1fr;
+  }
+
+  .dest-visual {
+    order: 2;
   }
 
   .gallery {
