@@ -20,6 +20,8 @@
     { "source": "/previa/lu-dias-concept/(.*)", "destination": "/previas/lu-dias-concept/$1" },
     { "source": "/previa/bombinas", "destination": "/previa/bombinas/index.html" },
     { "source": "/previa/bombinas/(.*)", "destination": "/previa/bombinas/$1" },
+    { "source": "/previa/estilo-e-beleza", "destination": "/previa/estilo-e-beleza/index.html" },
+    { "source": "/previa/estilo-e-beleza/(.*)", "destination": "/previa/estilo-e-beleza/$1" },
     { "source": "/espaco-origem", "destination": "/clientes/espaco-origem/index.html" },
     { "source": "/espaco-origem/tatuagem", "destination": "/clientes/espaco-origem/tatuagem/index.html" },
     { "source": "/espaco-origem/barbearia", "destination": "/clientes/espaco-origem/barbearia/index.html" },

@@ -47,7 +47,7 @@ for (const dir of dirsToCopy) {
 }
 
 // Copiar projetos de clientes publicados em produção
-const nestedDirsToCopy = ['clientes/espaco-origem', 'clientes/barbearia-811', 'previa/bombinas'];
+const nestedDirsToCopy = ['clientes/espaco-origem', 'clientes/barbearia-811', 'previa/bombinas', 'previa/estilo-e-beleza'];
 for (const dir of nestedDirsToCopy) {
   if (fs.existsSync(dir)) {
     fs.cpSync(dir, path.join(dist, dir), { recursive: true });
@@ -62,13 +62,14 @@ const b811Bases = [
   ['clientes/barbearia-811/cookies/index.html', '/clientes/barbearia-811/cookies/'],
   ['clientes/barbearia-811/sobre-o-site/index.html', '/clientes/barbearia-811/sobre-o-site/'],
   ['clientes/barbearia-811/jacarei-sjc/index.html', '/clientes/barbearia-811/jacarei-sjc/'],
-  ['previa/bombinas/index.html', '/previa/bombinas/']
+  ['previa/bombinas/index.html', '/previa/bombinas/'],
+  ['previa/estilo-e-beleza/index.html', '/previa/estilo-e-beleza/']
 ];
 for (const [rel, baseHref] of b811Bases) {
   const target = path.join(dist, rel);
   if (fs.existsSync(target)) {
     const html = fs.readFileSync(target, 'utf8').replace(
-      '<meta charset="utf-8" />',
+      /<meta\s+charset="utf-8"\s*\/?>/i,
       `<meta charset="utf-8" />\n  <base href="${baseHref}" />`
     );
     fs.writeFileSync(target, html, 'utf8');
