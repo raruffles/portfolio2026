@@ -24,6 +24,7 @@
 .section-head>div{grid-column:span 7}
 .section-head>p{grid-column:span 5;justify-self:end;width:100%}
 .split>* , .project>*{grid-column:span 6}
+#dicas .split{align-items:start}
 .lesson-grid>*,.posts>*{grid-column:span 4}
 .steps>*{grid-column:span 3}
 .gallery{grid-template-rows:repeat(2, minmax(0,200px));row-gap:16px}
@@ -91,6 +92,7 @@
  .contact-inner{padding:24px 16px}
  .foot-bottom>span:last-child{text-align:left}
  .slider-control{gap:8px}
+ #dicas .split>.frame{order:-1}
 }
 /* Modo de revisão: pressione G para ligar/desligar as guias de colunas.
    Também disponível com ?grid=1 no endereço. Invisível por padrão. */
