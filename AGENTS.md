@@ -36,3 +36,23 @@ Para qualquer alteração, criação ou refatoração no projeto, siga estritame
 - Resumir as alterações executadas com clareza.
 - Apresentar capturas e testes executados com sucesso.
 - Explicar como testar localmente.
+
+## DEPLOY DE PRODUÇÃO (REGRA OBRIGATÓRIA)
+
+O domínio `raphaelolima.com.br` é servido pelo **GitHub Pages** a partir da branch **`pages-production`** (NÃO da `main`).
+
+- **Nunca considere uma prévia publicada apenas por ter dado `git push origin main`.**
+- Para publicar qualquer prévia em `raphaelolima.com.br/previa/<categoria>/<slug>`:
+  1. Commite normalmente na `main`.
+  2. Use um worktree temporário na `pages-production`:
+     ```bash
+     git worktree add /tmp/wt-pages-prod origin/pages-production -B pages-production
+     mkdir -p /tmp/wt-pages-prod/previa/<categoria>
+     cp -r previa/<categoria>/<slug> /tmp/wt-pages-prod/previa/<categoria>/
+     git -C /tmp/wt-pages-prod add -f previa/<categoria>/<slug>
+     git -C /tmp/wt-pages-prod commit -m "feat: publish <nome> preview at /previa/<categoria>/<slug>"
+     git -C /tmp/wt-pages-prod push origin pages-production
+     git worktree remove /tmp/wt-pages-prod
+     ```
+  3. Nota: `previa` está no `.gitignore` da `pages-production`, por isso `git add -f` é obrigatório.
+
