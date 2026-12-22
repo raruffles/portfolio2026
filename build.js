@@ -47,7 +47,7 @@ for (const dir of dirsToCopy) {
 }
 
 // Copiar projetos de clientes publicados em produção
-const nestedDirsToCopy = ['clientes/espaco-origem', 'clientes/barbearia-811', 'previa/bombinas', 'previa/estilo-e-beleza'];
+const nestedDirsToCopy = ['clientes/espaco-origem', 'clientes/barbearia-811', 'previa/bombinas', 'previa/estilo-e-beleza', 'previa/esportes/wg-escola-de-surf'];
 for (const dir of nestedDirsToCopy) {
   if (fs.existsSync(dir)) {
     fs.cpSync(dir, path.join(dist, dir), { recursive: true });
@@ -63,7 +63,8 @@ const b811Bases = [
   ['clientes/barbearia-811/sobre-o-site/index.html', '/clientes/barbearia-811/sobre-o-site/'],
   ['clientes/barbearia-811/jacarei-sjc/index.html', '/clientes/barbearia-811/jacarei-sjc/'],
   ['previa/bombinas/index.html', '/previa/bombinas/'],
-  ['previa/estilo-e-beleza/index.html', '/previa/estilo-e-beleza/']
+  ['previa/estilo-e-beleza/index.html', '/previa/estilo-e-beleza/'],
+  ['previa/esportes/wg-escola-de-surf/index.html', '/previa/esportes/wg-escola-de-surf/']
 ];
 for (const [rel, baseHref] of b811Bases) {
   const target = path.join(dist, rel);
