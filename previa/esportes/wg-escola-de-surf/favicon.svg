@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#17201f"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="28" letter-spacing="-2.5" fill="#f8f7f3">WG</text>
+  <rect x="14" y="45" width="36" height="5" rx="2.5" fill="#f4ca20" transform="rotate(-6 32 47.5)"/>
+</svg>
