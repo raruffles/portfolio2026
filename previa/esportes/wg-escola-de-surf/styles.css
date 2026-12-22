@@ -20,6 +20,10 @@
 #hero-description{min-height:4.8em}
 .hero-photo{grid-column:span 7;height:540px;min-height:540px;max-height:540px}
 .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.slider-control{gap:4px}
+.slide-dot{border:0;border-bottom:0;background:none;padding:0;min-width:32px;min-height:44px;display:grid;place-items:center}
+.slide-dot::after{content:'';width:10px;height:10px;border-radius:999px;background:var(--line);transition:background .15s,width .15s}
+.slide-dot[aria-pressed=true]::after{width:24px;background:var(--ink)}
 .trust{row-gap:16px}
 .trust-item{grid-column:span 4;gap:16px}
 .trust-item+.trust-item{padding-left:16px}
